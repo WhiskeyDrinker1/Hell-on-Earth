@@ -1,0 +1,42 @@
+{
+  "itemRegistry": {
+    // --- RINGS ---
+    "ring_protection": { "name": "Ring of Protection", "type": "ring", "rarity": "uncommon", "tags": ["defenseBoost"], "weight": 5, "worldLimit": 50 },
+    "ring_strength": { "name": "Ring of Strength", "type": "ring", "rarity": "rare", "tags": ["strengthBoost"], "weight": 5, "worldLimit": 30 },
+    "ring_fire_resistance": { "name": "Ring of Fire Resistance", "type": "ring", "rarity": "rare", "tags": ["fireResist"], "weight": 5, "worldLimit": 20 },
+    "ring_spell_storing": { "name": "Ring of Spell Storing", "type": "ring", "rarity": "rare", "tags": ["magicBoost"], "weight": 5, "worldLimit": 15 },
+    "ring_three_wishes": { "name": "Ring of Three Wishes", "type": "ring", "rarity": "legendary", "tags": ["wishCasting"], "weight": 3, "worldLimit": 1 },
+    "ring_unique_01": { "reserved": true }, "ring_unique_02": { "reserved": true },
+    "ring_unique_03": { "reserved": true }, "ring_unique_04": { "reserved": true },
+    "ring_unique_05": { "reserved": true }, "ring_unique_06": { "reserved": true },
+    "ring_unique_07": { "reserved": true }, "ring_unique_08": { "reserved": true },
+    "ring_unique_09": { "reserved": true }, "ring_unique_10": { "reserved": true },
+
+    // --- AMULETS ---
+    "amulet_health": { "name": "Amulet of Health", "type": "amulet", "rarity": "rare", "tags": ["constitutionBoost"], "weight": 8, "worldLimit": 20 },
+    "amulet_nature": { "name": "Amulet of Nature's Whisper", "type": "amulet", "rarity": "uncommon", "tags": ["druidic"], "weight": 8, "worldLimit": 25 },
+    "amulet_mind_shielding": { "name": "Amulet of Mind Shielding", "type": "amulet", "rarity": "rare", "tags": ["psychicResist"], "weight": 8, "worldLimit": 15 },
+    "amulet_phoenix": { "name": "Amulet of the Phoenix", "type": "amulet", "rarity": "legendary", "tags": ["rebirth","fireAffinity"], "weight": 5, "worldLimit": 1 },
+    "amulet_unique_01": { "reserved": true }, "amulet_unique_02": { "reserved": true },
+    "amulet_unique_03": { "reserved": true }, "amulet_unique_04": { "reserved": true },
+    "amulet_unique_05": { "reserved": true }, "amulet_unique_06": { "reserved": true },
+    "amulet_unique_07": { "reserved": true }, "amulet_unique_08": { "reserved": true },
+    "amulet_unique_09": { "reserved": true }, "amulet_unique_10": { "reserved": true }
+  },
+
+  "gearPools": {
+    "rings": [
+      "ring_protection",
+      "ring_strength",
+      "ring_fire_resistance",
+      "ring_spell_storing",
+      "ring_three_wishes"
+    ],
+    "amulets": [
+      "amulet_health",
+      "amulet_nature",
+      "amulet_mind_shielding",
+      "amulet_phoenix"
+    ]
+  }
+}

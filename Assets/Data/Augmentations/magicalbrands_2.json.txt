@@ -1,0 +1,179 @@
+{
+  "brands": [
+    {
+      "name": "Brand of Iron Will",
+      "effect": "Grants +5% resistance to mental control effects.",
+      "activation": "Glows pale blue when resisting control",
+      "penalty": "Minor stamina regen reduction (-1%)",
+      "synergyTags": ["Mind", "Defense"]
+    },
+    {
+      "name": "Brand of Cinderstep",
+      "effect": "Leaves faint fiery footprints for 3 sec after passing.",
+      "activation": "Glows ember red while sprinting",
+      "penalty": "Slight heat buildup (-1 stamina regen in hot climates)",
+      "synergyTags": ["Fire", "Mobility"]
+    },
+    {
+      "name": "Brand of Serpent's Grace",
+      "effect": "Increases dodge roll distance by 10%.",
+      "activation": "Soft green shimmer when rolling",
+      "penalty": "Reduced block effectiveness (-2%)",
+      "synergyTags": ["Agility", "Evasion"]
+    },
+    {
+      "name": "Brand of Abyssal Whisper",
+      "effect": "Can understand basic demonic phrases.",
+      "activation": "Glows dark violet when demons speak",
+      "penalty": "Holy-aligned NPCs distrust you (-2 reputation)",
+      "synergyTags": ["Language", "Darkness"]
+    },
+    {
+      "name": "Brand of Shardskin",
+      "effect": "Reflects 2% of melee damage back to attacker.",
+      "activation": "Glows sharp silver during combat",
+      "penalty": "Slight reduction in healing received (-1%)",
+      "synergyTags": ["Defense", "Physical"]
+    },
+    {
+      "name": "Brand of Echo Pulse",
+      "effect": "Reveals enemies behind walls within 5 ft for 2 sec (30 sec cooldown).",
+      "activation": "Soft pulse of sound wave effect",
+      "penalty": "Increased detection chance by enemies (+2%)",
+      "synergyTags": ["Perception", "Utility"]
+    },
+    {
+      "name": "Brand of Emberheart",
+      "effect": "Fire spells cost -5% mana.",
+      "activation": "Glows faint orange during spellcasting",
+      "penalty": "Cold spells cost +5% mana",
+      "synergyTags": ["Fire", "Magic"]
+    },
+    {
+      "name": "Brand of Frostbite",
+      "effect": "Melee strikes inflict minor frost slow (1 sec).",
+      "activation": "Light blue glow on hit",
+      "penalty": "Reduced unarmed attack speed (-2%)",
+      "synergyTags": ["Cold", "Offense"]
+    },
+    {
+      "name": "Brand of Venomfang",
+      "effect": "Unarmed strikes have 10% chance to poison (minor).",
+      "activation": "Glows faint green on activation",
+      "penalty": "Slight charisma penalty (-1 with animals)",
+      "synergyTags": ["Poison", "Offense"]
+    },
+    {
+      "name": "Brand of Specter’s Shroud",
+      "effect": "Reduces fall damage by 20%.",
+      "activation": "Glows faint gray while falling",
+      "penalty": "Reduced jump height (-3%)",
+      "synergyTags": ["Mobility", "Defense"]
+    },
+    {
+      "name": "Brand of Howling Gale",
+      "effect": "Dash ability has 10% longer distance.",
+      "activation": "Whirling wind effect when dashing",
+      "penalty": "Slight increased cooldown on dash (+1 sec)",
+      "synergyTags": ["Wind", "Mobility"]
+    },
+    {
+      "name": "Brand of Stonefist",
+      "effect": "+5 unarmed melee damage.",
+      "activation": "Arms glow earthy brown during punches",
+      "penalty": "Reduced finesse weapon accuracy (-3%)",
+      "synergyTags": ["Earth", "Offense"]
+    },
+    {
+      "name": "Brand of Spirit Bond",
+      "effect": "Slightly increases summoned creature health (+5%).",
+      "activation": "White tether effect on summoned allies",
+      "penalty": "Reduced personal healing (-2%)",
+      "synergyTags": ["Summoning", "Spirit"]
+    },
+    {
+      "name": "Brand of Oathkeeper",
+      "effect": "Reputation gain +2% with lawful factions.",
+      "activation": "Glows bright silver when accepting quests",
+      "penalty": "Reputation gain -2% with chaotic factions",
+      "synergyTags": ["Social", "Alignment"]
+    },
+    {
+      "name": "Brand of Shadowfang",
+      "effect": "Gain +10% backstab damage bonus.",
+      "activation": "Glows dark gray when attacking from behind",
+      "penalty": "Backstab detection radius increased (+5%)",
+      "synergyTags": ["Stealth", "Offense"]
+    },
+    {
+      "name": "Brand of Crimson Pact",
+      "effect": "Once per day, heal 25% of max HP when killing an enemy (cooldown: 24 hrs).",
+      "activation": "Pulses red on activation",
+      "penalty": "Max HP reduced by 5%",
+      "synergyTags": ["Blood", "Survival"]
+    },
+    {
+      "name": "Brand of Emberveil",
+      "effect": "Grants mild fire aura (1 dmg/sec) to nearby enemies.",
+      "activation": "Glows faint red constantly",
+      "penalty": "Slight vulnerability to water-based effects (+5%)",
+      "synergyTags": ["Fire", "Offense"]
+    },
+    {
+      "name": "Brand of Verdant Soul",
+      "effect": "Natural poisons deal -10% damage to you.",
+      "activation": "Glows bright green near poisonous plants",
+      "penalty": "Melee weapon attack damage reduced (-2%)",
+      "synergyTags": ["Nature", "Defense"]
+    },
+    {
+      "name": "Brand of Phantom Echo",
+      "effect": "Illusion magic costs -5%.",
+      "activation": "Pale purple shimmer when casting illusions",
+      "penalty": "Evocation spells cost +5%",
+      "synergyTags": ["Illusion", "Magic"]
+    },
+    {
+      "name": "Brand of Twin Souls",
+      "effect": "Allows revival of one ally per day at 10% HP.",
+      "activation": "Bright white pulse during revival",
+      "penalty": "Max mana reduced by 10%",
+      "synergyTags": ["Healing", "Spirit"]
+    },
+    {
+      "name": "Brand of Emberfang",
+      "effect": "Animal companions deal +5% fire damage.",
+      "activation": "Faint red glow on companions’ attacks",
+      "penalty": "Reduced frost resistance (-5%)",
+      "synergyTags": ["Companion", "Fire"]
+    },
+    {
+      "name": "Brand of Iron Bond",
+      "effect": "Chains and bindings break 10% faster when struggling.",
+      "activation": "Metallic glimmer when breaking free",
+      "penalty": "Slight charisma penalty (-2 with merchants)",
+      "synergyTags": ["Utility", "Strength"]
+    },
+    {
+      "name": "Brand of Frostshield",
+      "effect": "Gain 5% shield block effectiveness when using a shield.",
+      "activation": "Blue sheen across shield face",
+      "penalty": "Reduced unarmed attack speed (-3%)",
+      "synergyTags": ["Cold", "Defense"]
+    },
+    {
+      "name": "Brand of Blazing Halo",
+      "effect": "Minor fire damage reduction (3%) and bright head aura.",
+      "activation": "Flaming halo effect above head",
+      "penalty": "Reduced stealth (-5%)",
+      "synergyTags": ["Fire", "Holy"]
+    },
+    {
+      "name": "Brand of Arcane Pulse",
+      "effect": "Melee weapon attacks deal minor arcane damage (1 extra dmg).",
+      "activation": "Glows magenta on strikes",
+      "penalty": "Arcane spell costs +5%",
+      "synergyTags": ["Arcane", "Offense"]
+    }
+  ]
+}

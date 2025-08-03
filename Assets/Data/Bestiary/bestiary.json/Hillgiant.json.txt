@@ -1,0 +1,24 @@
+{
+  "name": "Hill Giant",
+  "category": "Giant",
+  "description": "A massive and brutish humanoid giant that dwells in hills and caves, relying on brute strength over cunning.",
+  "stats": {
+    "strength": { "min": 18, "max": 22 },
+    "dexterity": { "min": 6, "max": 10 },
+    "intelligence": { "min": 6, "max": 9 },
+    "constitution": { "min": 16, "max": 20 }
+  },
+  "abilities": [
+    "Club Smash",
+    "Rock Throw",
+    "Stomp"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 1, "damageMax": 3 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "May carry crude weapons, animal pelts, or food supplies"
+  },
+  "aiProfile": "aggressive"
+}

@@ -1,0 +1,54 @@
+{
+  "tattoo_synergies": [
+    {
+      "name": "Elemental Trinity",
+      "brands": ["Brand of Frostvein", "Brand of Emberfang", "Brand of Gale Tongue"],
+      "effect": "Reduces all elemental damage taken by 5% and grants a 10% resistance bonus against environmental hazards."
+    },
+    {
+      "name": "Specter’s Chains",
+      "brands": ["Brand of Specter Chain", "Brand of Hollow Breath", "Brand of Void Touch"],
+      "effect": "Allows grappling incorporeal enemies and pulling objects through magical barriers."
+    },
+    {
+      "name": "Nature’s Bloom",
+      "brands": ["Brand of Radiant Bloom", "Brand of Heart Echo", "Brand of Lantern Heart"],
+      "effect": "Passive health regeneration increased by 3% in natural environments."
+    },
+    {
+      "name": "Iron March Alliance",
+      "brands": ["Brand of Iron March", "Brand of Titan Grip", "Brand of Quickbind"],
+      "effect": "Increases group buff radius by 10% and reduces party travel time by 5%."
+    },
+    {
+      "name": "Crimson Predator",
+      "brands": ["Brand of Crimson Howl", "Brand of Ember Fang", "Brand of Shatterfang"],
+      "effect": "Damage versus beasts increased by 10% and critical bite attacks restore 1% stamina."
+    },
+    {
+      "name": "Frozen Sentinel",
+      "brands": ["Brand of Frozen Veil", "Brand of Frostvein", "Brand of Iron Will"],
+      "effect": "Freezing effects last 20% longer on enemies and resistances to cold increase by 10%."
+    },
+    {
+      "name": "Forgefire Mastery",
+      "brands": ["Brand of Bloodforge", "Brand of Star Forge", "Brand of Ember Vault"],
+      "effect": "Crafted fire-imbued weapons gain +2 base damage and 10% durability."
+    },
+    {
+      "name": "Shadow Veil",
+      "brands": ["Brand of Gloomveil", "Brand of Quickbind", "Brand of Mirage Step"],
+      "effect": "Stealth skill effectiveness increased by 15% at night or in shadowy areas."
+    },
+    {
+      "name": "Holy Aegis",
+      "brands": ["Brand of Silver Mark", "Brand of Lantern Heart", "Brand of Radiant Bloom"],
+      "effect": "Healing effects increased by 10% and undead attacks reduced by 5%."
+    },
+    {
+      "name": "Void Whisperer",
+      "brands": ["Brand of Hollow Breath", "Brand of Void Touch", "Brand of Heart Echo"],
+      "effect": "Gain the ability to perceive invisible entities and open minor dimensional rifts."
+    }
+  ]
+}

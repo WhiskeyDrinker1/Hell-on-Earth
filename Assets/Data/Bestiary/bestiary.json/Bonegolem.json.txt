@@ -1,0 +1,63 @@
+{
+  "Name": "Bone Golem",
+  "Type": "Construct",
+  "Subtypes": ["Undead-Infused"],
+  "Alignment": "Neutral Evil",
+  "Size": "Large",
+  "HitDice": "12d10+40",
+  "HitPoints": "100–150",
+  "ArmorClass": 16,
+  "Speed": {
+    "Walk": 30
+  },
+  "Attributes": {
+    "Strength": "18–20",
+    "Dexterity": "10–12",
+    "Constitution": "18–20",
+    "Intelligence": "3–6",
+    "Wisdom": "10–12",
+    "Charisma": "5–7"
+  },
+  "SavingThrows": {
+    "Strength": "+7",
+    "Constitution": "+8"
+  },
+  "Skills": ["Perception +4"],
+  "DamageResistances": ["Piercing from nonmagical weapons", "Slashing from nonmagical weapons"],
+  "DamageImmunities": ["Poison", "Necrotic", "Psychic"],
+  "ConditionImmunities": ["Charmed", "Exhaustion", "Frightened", "Paralyzed", "Petrified", "Poisoned"],
+  "Senses": ["Darkvision 60 ft.", "Passive Perception 14"],
+  "Languages": ["Understands creator’s language but cannot speak"],
+  "ChallengeRating": 8,
+  "Abilities": {
+    "BoneStorm": {
+      "Description": "Spins violently, spraying bone shards in a 20 ft. radius. Each creature in the area must succeed on a DC 15 Dexterity saving throw or take 3d8 piercing damage.",
+      "Cooldown": "Recharge 5–6"
+    },
+    "Reconstruction": {
+      "Description": "If reduced to 0 HP, reforms in 1 minute unless its bones are blessed or destroyed with fire/holy damage.",
+      "Cooldown": "Passive"
+    },
+    "Undead Binding": {
+      "Description": "Created by necromantic rituals; resists most magic control but can be disrupted with high-level Dispel Magic.",
+      "Cooldown": "Passive"
+    }
+  },
+  "ControlResistance": {
+    "Turnable": false,
+    "TurnResistance": "Immune to Turn Undead",
+    "Exorcisable": false
+  },
+  "LootPoolReference": "Construct_UndeadFusion_Loot",
+  "Behavior": {
+    "Aggression": "Relentlessly defends master’s territory or follows standing orders.",
+    "RetreatThreshold": "Does not retreat unless magically commanded.",
+    "Tactics": [
+      "Charges front line targets.",
+      "Uses BoneStorm early to break formations.",
+      "Focuses on weakest armored foes with brute force."
+    ]
+  },
+  "Environment": ["Necromancer Lairs", "Cursed Battlefields", "Underground Temples"],
+  "Lore": "A bone golem is crafted from countless skeletal remains and bound together with unholy magic. These constructs are often used as guardians for powerful necromancers or as enforcers for undead armies. Their unnatural resilience and bone-shattering attacks make them a terrifying force."
+}

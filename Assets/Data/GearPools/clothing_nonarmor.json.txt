@@ -1,0 +1,29 @@
+{
+  "itemRegistry": {
+    // --- CLOTHING (COMMON) ---
+    "common_tunic": { "name": "Common Tunic", "type": "clothing", "rarity": "common", "tags": ["basicWear"], "effect": "none", "weight": 5, "worldLimit": 300 },
+    "common_trousers": { "name": "Common Trousers", "type": "clothing", "rarity": "common", "tags": ["basicWear"], "effect": "none", "weight": 5, "worldLimit": 300 },
+    "common_boots": { "name": "Common Boots", "type": "clothing", "rarity": "common", "tags": ["basicWear"], "effect": "none", "weight": 8, "worldLimit": 300 },
+    "traveler_cloak": { "name": "Traveler's Cloak", "type": "clothing", "rarity": "common", "tags": ["weatherProtection"], "effect": "reduce_weather_penalty", "weight": 10, "worldLimit": 150 },
+    "hat_straw": { "name": "Straw Hat", "type": "clothing", "rarity": "common", "tags": ["sunProtection"], "effect": "reduce_sun_penalty", "weight": 2, "worldLimit": 100 },
+    
+    // --- NOBLE / STYLED WEAR ---
+    "noble_outfit": { "name": "Noble Outfit", "type": "clothing", "rarity": "uncommon", "tags": ["social"], "effect": "bonus_diplomacy", "weight": 15, "worldLimit": 50 },
+    "silk_robe": { "name": "Silk Robe", "type": "clothing", "rarity": "uncommon", "tags": ["luxury"], "effect": "bonus_charisma", "weight": 10, "worldLimit": 50 },
+    "hooded_cloak": { "name": "Hooded Cloak", "type": "clothing", "rarity": "common", "tags": ["stealth"], "effect": "bonus_stealth_small", "weight": 8, "worldLimit": 75 },
+
+    // --- LIGHT NON-ARMOR UTILITY WEAR ---
+    "tool_belt": { "name": "Utility Tool Belt", "type": "clothing", "rarity": "uncommon", "tags": ["utility"], "effect": "carry_capacity+5%", "weight": 6, "worldLimit": 50 },
+    "messenger_bag": { "name": "Messenger Bag", "type": "clothing", "rarity": "common", "tags": ["storage"], "effect": "carry_capacity+3%", "weight": 5, "worldLimit": 100 },
+
+    // --- UNIQUE PLACEHOLDERS ---
+    "clothing_unique_01": { "reserved": true },
+    "clothing_unique_02": { "reserved": true }
+  },
+
+  "gearPools": {
+    "commonWear": ["common_tunic","common_trousers","common_boots","traveler_cloak","hat_straw"],
+    "nobleWear": ["noble_outfit","silk_robe","hooded_cloak"],
+    "utilityWear": ["tool_belt","messenger_bag"]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "itemRegistry": {
+    // --- LIGHT ARMOR ---
+    "padded_armor": { "name": "Padded Armor", "type": "armor", "subtype": "light", "tier": 1, "weight": 70, "tags": ["universal"], "worldLimit": null },
+    "leather_armor": { "name": "Leather Armor", "type": "armor", "subtype": "light", "tier": 1, "weight": 70, "tags": ["universal"], "worldLimit": null },
+    "studded_leather": { "name": "Studded Leather", "type": "armor", "subtype": "light", "tier": 2, "weight": 50, "tags": ["urban", "forest"], "worldLimit": null },
+    "elven_cloak": { "name": "Elven Cloak", "type": "armor", "subtype": "light", "tier": 3, "weight": 20, "tags": ["forest"], "worldLimit": 3 },
+    "shadowmantle": { "name": "Shadowmantle", "type": "armor", "subtype": "light", "tier": 4, "weight": 10, "tags": ["underworld"], "worldLimit": 2 },
+    "dragonscale_shirt": { "name": "Dragonscale Shirt", "type": "armor", "subtype": "light", "tier": 5, "weight": 5, "tags": ["dragon"], "worldLimit": 1 },
+    // Light Armor Placeholders
+    "light_unique_01": { "id": "light_unique_01", "reserved": true },
+    "light_unique_02": { "id": "light_unique_02", "reserved": true },
+
+    // --- MEDIUM ARMOR ---
+    "hide_armor": { "name": "Hide Armor", "type": "armor", "subtype": "medium", "tier": 1, "weight": 70, "tags": ["wild"], "worldLimit": null },
+    "chain_shirt": { "name": "Chain Shirt", "type": "armor", "subtype": "medium", "tier": 2, "weight": 60, "tags": ["universal"], "worldLimit": null },
+    "scale_mail": { "name": "Scale Mail", "type": "armor", "subtype": "medium", "tier": 3, "weight": 40, "tags": ["urban"], "worldLimit": null },
+    "mithral_armor": { "name": "Mithral Armor", "type": "armor", "subtype": "medium", "tier": 4, "weight": 15, "tags": ["dwarven"], "worldLimit": 2 },
+    "celestial_chain": { "name": "Celestial Chain", "type": "armor", "subtype": "medium", "tier": 5, "weight": 5, "tags": ["divine"], "worldLimit": 1 },
+    // Medium Armor Placeholders
+    "medium_unique_01": { "id": "medium_unique_01", "reserved": true },
+    "medium_unique_02": { "id": "medium_unique_02", "reserved": true },
+
+    // --- HEAVY ARMOR ---
+    "chain_mail": { "name": "Chain Mail", "type": "armor", "subtype": "heavy", "tier": 2, "weight": 60, "tags": ["universal"], "worldLimit": null },
+    "splint_mail": { "name": "Splint Mail", "type": "armor", "subtype": "heavy", "tier": 3, "weight": 40, "tags": ["urban"], "worldLimit": null },
+    "plate_armor": { "name": "Plate Armor", "type": "armor", "subtype": "heavy", "tier": 4, "weight": 15, "tags": ["urban"], "worldLimit": null },
+    "dragon_plate": { "name": "Dragon Plate", "type": "armor", "subtype": "heavy", "tier": 5, "weight": 5, "tags": ["dragon"], "worldLimit": 1 },
+    // Heavy Armor Placeholders
+    "heavy_unique_01": { "id": "heavy_unique_01", "reserved": true },
+    "heavy_unique_02": { "id": "heavy_unique_02", "reserved": true },
+
+    // --- SHIELDS ---
+    "wooden_shield": { "name": "Wooden Shield", "type": "armor", "subtype": "shield", "tier": 1, "weight": 80, "tags": ["forest"], "worldLimit": null },
+    "steel_shield": { "name": "Steel Shield", "type": "armor", "subtype": "shield", "tier": 2, "weight": 60, "tags": ["urban"], "worldLimit": null },
+    "tower_shield": { "name": "Tower Shield", "type": "armor", "subtype": "shield", "tier": 3, "weight": 40, "tags": ["urban"], "worldLimit": null },
+    "divine_aegis": { "name": "Divine Aegis", "type": "armor", "subtype": "shield", "tier": 5, "weight": 5, "tags": ["divine"], "worldLimit": 1 },
+    // Shield Placeholders
+    "shield_unique_01": { "id": "shield_unique_01", "reserved": true },
+    "shield_unique_02": { "id": "shield_unique_02", "reserved": true }
+  },
+  "gearPools": {
+    "light": {
+      "tier1": ["padded_armor", "leather_armor"],
+      "tier2": ["studded_leather"],
+      "tier3": ["elven_cloak"],
+      "tier4": ["shadowmantle"],
+      "tier5": ["dragonscale_shirt"]
+    },
+    "medium": {
+      "tier1": ["hide_armor"],
+      "tier2": ["chain_shirt"],
+      "tier3": ["scale_mail"],
+      "tier4": ["mithral_armor"],
+      "tier5": ["celestial_chain"]
+    },
+    "heavy": {
+      "tier2": ["chain_mail"],
+      "tier3": ["splint_mail"],
+      "tier4": ["plate_armor"],
+      "tier5": ["dragon_plate"]
+    },
+    "shield": {
+      "tier1": ["wooden_shield"],
+      "tier2": ["steel_shield"],
+      "tier3": ["tower_shield"],
+      "tier5": ["divine_aegis"]
+    }
+  }
+}

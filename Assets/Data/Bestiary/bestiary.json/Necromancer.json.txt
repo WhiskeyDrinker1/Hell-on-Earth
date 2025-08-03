@@ -1,0 +1,24 @@
+{
+  "name": "Necromancer",
+  "category": "Humanoid",
+  "description": "A twisted mortal spellcaster who commands legions of undead and wields forbidden death magic.",
+  "stats": {
+    "strength": { "min": 6, "max": 10 },
+    "dexterity": { "min": 8, "max": 12 },
+    "intelligence": { "min": 16, "max": 20 },
+    "constitution": { "min": 10, "max": 14 }
+  },
+  "abilities": [
+    "Raise Dead",
+    "Bone Spear",
+    "Deathly Grasp"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 3, "damageMax": 6 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Can carry rare necromantic tomes and cursed staves"
+  },
+  "aiProfile": "caster"
+}

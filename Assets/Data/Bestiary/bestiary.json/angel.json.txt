@@ -1,0 +1,65 @@
+{
+  "Name": "Angel (Contract Guardian)",
+  "Type": "Celestial",
+  "Subtypes": ["Divine", "Contract Entity"],
+  "Alignment": "Lawful Good",
+  "Size": "Large",
+  "HitDice": "18d10+54",
+  "HitPoints": "144–198",
+  "ArmorClass": 18,
+  "Speed": {
+    "Walk": 40,
+    "Fly": 90
+  },
+  "Attributes": {
+    "Strength": "18–20",
+    "Dexterity": "14–16",
+    "Constitution": "17–19",
+    "Intelligence": "14–17",
+    "Wisdom": "18–20",
+    "Charisma": "20–22"
+  },
+  "SavingThrows": {
+    "Wisdom": "+9",
+    "Charisma": "+11"
+  },
+  "Skills": ["Insight +9", "Perception +9", "Persuasion +11"],
+  "DamageResistances": ["Radiant", "Necrotic"],
+  "DamageImmunities": ["Poison"],
+  "ConditionImmunities": ["Charmed", "Exhaustion", "Frightened", "Poisoned"],
+  "Senses": ["Darkvision 120 ft", "Passive Perception 19"],
+  "Languages": ["All, telepathy 120 ft"],
+  "ChallengeRating": 15,
+  "Abilities": {
+    "Healing Light": {
+      "Description": "Restores 30 (5d8+5) hit points to one ally within 30 ft.",
+      "Cooldown": "Recharge 5–6"
+    },
+    "Judgment Strike": {
+      "Description": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 21 (4d8+3) radiant damage.",
+      "Cooldown": "None"
+    },
+    "Protective Aura": {
+      "Description": "Allies within 10 ft. of the angel have advantage on saving throws against spells and other magical effects.",
+      "Cooldown": "Passive"
+    }
+  },
+  "ControlResistance": {
+    "Turnable": false,
+    "TurnResistance": null,
+    "Exorcisable": false,
+    "ExorcismDifficulty": null
+  },
+  "LootPoolReference": "Celestial_NPC_Loot",
+  "Behavior": {
+    "Aggression": "Only engages when contracts are broken or when an evil presence threatens its ward.",
+    "RetreatThreshold": "Will not retreat unless recalled to the Celestial Plane.",
+    "Tactics": [
+      "Uses Healing Light to keep allies alive.",
+      "Targets the most dangerous evil-aligned enemy.",
+      "Uses Judgment Strike to banish undead or fiends first."
+    ]
+  },
+  "Environment": ["Celestial Planes", "Sacred Sites", "Contract Events"],
+  "Lore": "These angels appear during death contract negotiations. They are warrior guardians tasked with ensuring that souls bound to celestial contracts honor their terms. When summoned, they shine with blinding radiance and wield weapons of pure divine energy."
+}

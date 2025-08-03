@@ -1,0 +1,24 @@
+{
+  "name": "Imp",
+  "category": "Demon",
+  "description": "A mischievous minor demon often serving as a familiar or scout for greater fiends.",
+  "stats": {
+    "strength": { "min": 4, "max": 6 },
+    "dexterity": { "min": 12, "max": 16 },
+    "intelligence": { "min": 8, "max": 12 },
+    "constitution": { "min": 5, "max": 8 }
+  },
+  "abilities": [
+    "Sting",
+    "Invisibility",
+    "Firebolt"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 0, "damageMax": 2 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Occasionally carries minor enchanted trinkets"
+  },
+  "aiProfile": "evasive"
+}

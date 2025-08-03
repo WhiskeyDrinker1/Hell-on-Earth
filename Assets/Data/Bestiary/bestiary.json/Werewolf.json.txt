@@ -1,0 +1,24 @@
+{
+  "name": "Werewolf",
+  "category": "Shapeshifter",
+  "description": "A cursed humanoid that transforms into a vicious wolf-like creature during full moons or when enraged.",
+  "stats": {
+    "strength": { "min": 14, "max": 20 },
+    "dexterity": { "min": 12, "max": 18 },
+    "intelligence": { "min": 8, "max": 12 },
+    "constitution": { "min": 12, "max": 16 }
+  },
+  "abilities": [
+    "Claw Swipe",
+    "Howl of Terror",
+    "Savage Leap"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 1, "damageMax": 3 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "May carry torn clothing, silver trinkets, or rare pelts"
+  },
+  "aiProfile": "feral"
+}

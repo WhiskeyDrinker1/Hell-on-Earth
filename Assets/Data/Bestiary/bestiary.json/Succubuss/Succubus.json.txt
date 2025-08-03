@@ -1,0 +1,71 @@
+{
+  "id": "succubus_001",
+  "name": "Succubus",
+  "type": "Demon",
+  "description": "A seductive and deadly demon that drains life and willpower from its victims.",
+  "alignment": "Chaotic Evil",
+  "attributes": {
+    "strength": [12, 15],
+    "dexterity": [16, 20],
+    "constitution": [10, 13],
+    "intelligence": [14, 18],
+    "wisdom": [12, 15],
+    "charisma": [18, 22]
+  },
+  "abilities": [
+    {
+      "name": "Charm",
+      "description": "Attempts to magically charm a target into obedience.",
+      "effect": "Charm status effect for 10–20 seconds based on resistance.",
+      "cooldown": 15
+    },
+    {
+      "name": "Life Drain",
+      "description": "Drains life from the target, healing the succubus for half the damage dealt.",
+      "damage": "2d8+4 necrotic",
+      "cooldown": 20
+    },
+    {
+      "name": "Death Burst",
+      "description": "On death, releases a burst of infernal energy dealing 1–4 damage to all nearby enemies.",
+      "damage": "1d4 fire/necrotic",
+      "cooldown": 0
+    }
+  ],
+  "equipmentPool": {
+    "primaryWeapons": ["Flaming Whip", "Shadow Dagger", "Infernal Shortsword"],
+    "armor": ["Infernal Leathers", "Dark Cloak of Resistance"],
+    "magicItems": ["Charm Amulet", "Demonic Sigil"]
+  },
+  "lootTable": {
+    "gold": [20, 50],
+    "items": [
+      "Random gear (weighted toward demonic items)",
+      "Infernal Trinket (rare)",
+      "Potion of Stamina"
+    ],
+    "chanceUnique": 0.05
+  },
+  "resistances": {
+    "fire": 50,
+    "necrotic": 25,
+    "cold": -10
+  },
+  "turningDifficulty": {
+    "holy": 16,
+    "arcane": 12
+  },
+  "aiBehavior": {
+    "engagementRange": 20,
+    "preferredRange": "Close",
+    "fleeThreshold": 0.1,
+    "specialLogic": "Attempts to charm first, then closes distance for life drain."
+  },
+  "spawnRules": {
+    "biomes": ["Underworld", "Corrupted Temples"],
+    "spawnChance": 0.03,
+    "minGroupSize": 1,
+    "maxGroupSize": 2,
+    "bossVariantChance": 0.1
+  }
+}

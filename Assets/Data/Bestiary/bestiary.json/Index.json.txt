@@ -1,0 +1,27 @@
+{
+  "creatures": [
+    "Succubus.json",
+    "Imp.json",
+    "HillGiant.json",
+    "Skeleton.json",
+    "Vampire.json",
+    "Werewolf.json",
+    "Lich.json",
+    "DemonLord.json",
+    "Wraith.json",
+    "Ghost.json",
+    "Ghast.json",
+    "Banshee.json",
+    "Zombie.json",
+    "Wight.json",
+    "Mummy.json",
+    "Hellhound.json",
+    "ShadowDemon.json",
+    "SoulEater.json",
+    "HellfireElemental.json",
+    "HarbingerOfDeath.json",
+    "Necromancer.json",
+    "WickedSiren.json",
+    "Nightmare.json"
+  ]
+}

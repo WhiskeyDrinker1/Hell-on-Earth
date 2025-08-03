@@ -1,0 +1,24 @@
+{
+  "name": "Wraith",
+  "category": "Undead",
+  "description": "A malevolent, incorporeal spirit that drains life from the living and chills the air around it.",
+  "stats": {
+    "strength": { "min": 6, "max": 10 },
+    "dexterity": { "min": 14, "max": 18 },
+    "intelligence": { "min": 10, "max": 14 },
+    "constitution": { "min": 8, "max": 12 }
+  },
+  "abilities": [
+    "Life Drain",
+    "Incorporeal Movement",
+    "Chilling Touch"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 2, "damageMax": 5 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Rarely carries spectral essences or cursed relics"
+  },
+  "aiProfile": "haunting"
+}

@@ -1,0 +1,60 @@
+{
+  "itemRegistry": {
+    // --- BELTS ---
+    "belt_of_giant_strength": { "name": "Belt of Giant Strength", "type": "magic", "subtype": "belt", "rarity": "legendary", "tags": ["strength"], "weight": 15, "worldLimit": 3 },
+    "belt_of_dexterity": { "name": "Belt of Dexterity", "type": "magic", "subtype": "belt", "rarity": "rare", "tags": ["dexterity"], "weight": 30, "worldLimit": 5 },
+    "belt_unique_01": { "reserved": true }, "belt_unique_02": { "reserved": true }, "belt_unique_03": { "reserved": true },
+    "belt_unique_04": { "reserved": true }, "belt_unique_05": { "reserved": true }, "belt_unique_06": { "reserved": true },
+    "belt_unique_07": { "reserved": true }, "belt_unique_08": { "reserved": true }, "belt_unique_09": { "reserved": true },
+    "belt_unique_10": { "reserved": true },
+
+    // --- BOOTS ---
+    "boots_of_speed": { "name": "Boots of Speed", "type": "magic", "subtype": "boots", "rarity": "rare", "tags": ["speed"], "weight": 40, "worldLimit": 7 },
+    "boots_of_elvenkind": { "name": "Boots of Elvenkind", "type": "magic", "subtype": "boots", "rarity": "uncommon", "tags": ["stealth"], "weight": 50, "worldLimit": 10 },
+    "boots_unique_01": { "reserved": true }, "boots_unique_02": { "reserved": true }, "boots_unique_03": { "reserved": true },
+    "boots_unique_04": { "reserved": true }, "boots_unique_05": { "reserved": true }, "boots_unique_06": { "reserved": true },
+    "boots_unique_07": { "reserved": true }, "boots_unique_08": { "reserved": true }, "boots_unique_09": { "reserved": true },
+    "boots_unique_10": { "reserved": true },
+
+    // --- GLOVES/GAUNTLETS ---
+    "gloves_of_thievery": { "name": "Gloves of Thievery", "type": "magic", "subtype": "gloves", "rarity": "uncommon", "tags": ["stealth","dexterity"], "weight": 60, "worldLimit": 10 },
+    "gauntlets_of_ogre_power": { "name": "Gauntlets of Ogre Power", "type": "magic", "subtype": "gloves", "rarity": "rare", "tags": ["strength"], "weight": 30, "worldLimit": 5 },
+    "gloves_unique_01": { "reserved": true }, "gloves_unique_02": { "reserved": true }, "gloves_unique_03": { "reserved": true },
+    "gloves_unique_04": { "reserved": true }, "gloves_unique_05": { "reserved": true }, "gloves_unique_06": { "reserved": true },
+    "gloves_unique_07": { "reserved": true }, "gloves_unique_08": { "reserved": true }, "gloves_unique_09": { "reserved": true },
+    "gloves_unique_10": { "reserved": true },
+
+    // --- CLOAKS/CAPES ---
+    "cloak_of_invisibility": { "name": "Cloak of Invisibility", "type": "magic", "subtype": "cloak", "rarity": "legendary", "tags": ["stealth"], "weight": 15, "worldLimit": 2 },
+    "cloak_of_protection": { "name": "Cloak of Protection", "type": "magic", "subtype": "cloak", "rarity": "rare", "tags": ["defense"], "weight": 40, "worldLimit": 5 },
+    "cloak_unique_01": { "reserved": true }, "cloak_unique_02": { "reserved": true }, "cloak_unique_03": { "reserved": true },
+    "cloak_unique_04": { "reserved": true }, "cloak_unique_05": { "reserved": true }, "cloak_unique_06": { "reserved": true },
+    "cloak_unique_07": { "reserved": true }, "cloak_unique_08": { "reserved": true }, "cloak_unique_09": { "reserved": true },
+    "cloak_unique_10": { "reserved": true },
+
+    // --- BRACERS ---
+    "bracers_of_archery": { "name": "Bracers of Archery", "type": "magic", "subtype": "bracers", "rarity": "uncommon", "tags": ["archery"], "weight": 50, "worldLimit": 10 },
+    "bracers_of_defense": { "name": "Bracers of Defense", "type": "magic", "subtype": "bracers", "rarity": "rare", "tags": ["defense"], "weight": 30, "worldLimit": 5 },
+    "bracers_unique_01": { "reserved": true }, "bracers_unique_02": { "reserved": true }, "bracers_unique_03": { "reserved": true },
+    "bracers_unique_04": { "reserved": true }, "bracers_unique_05": { "reserved": true }, "bracers_unique_06": { "reserved": true },
+    "bracers_unique_07": { "reserved": true }, "bracers_unique_08": { "reserved": true }, "bracers_unique_09": { "reserved": true },
+    "bracers_unique_10": { "reserved": true },
+
+    // --- TALISMANS ---
+    "talisman_of_pure_good": { "name": "Talisman of Pure Good", "type": "magic", "subtype": "talisman", "rarity": "legendary", "tags": ["holy"], "weight": 10, "worldLimit": 1 },
+    "talisman_of_ultimate_evil": { "name": "Talisman of Ultimate Evil", "type": "magic", "subtype": "talisman", "rarity": "legendary", "tags": ["evil"], "weight": 10, "worldLimit": 1 },
+    "talisman_unique_01": { "reserved": true }, "talisman_unique_02": { "reserved": true }, "talisman_unique_03": { "reserved": true },
+    "talisman_unique_04": { "reserved": true }, "talisman_unique_05": { "reserved": true }, "talisman_unique_06": { "reserved": true },
+    "talisman_unique_07": { "reserved": true }, "talisman_unique_08": { "reserved": true }, "talisman_unique_09": { "reserved": true },
+    "talisman_unique_10": { "reserved": true }
+  },
+
+  "gearPools": {
+    "belts": ["belt_of_giant_strength", "belt_of_dexterity"],
+    "boots": ["boots_of_speed", "boots_of_elvenkind"],
+    "gloves": ["gloves_of_thievery", "gauntlets_of_ogre_power"],
+    "cloaks": ["cloak_of_invisibility", "cloak_of_protection"],
+    "bracers": ["bracers_of_archery", "bracers_of_defense"],
+    "talismans": ["talisman_of_pure_good", "talisman_of_ultimate_evil"]
+  }
+}

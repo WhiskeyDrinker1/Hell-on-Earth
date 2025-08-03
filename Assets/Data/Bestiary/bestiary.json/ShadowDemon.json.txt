@@ -1,0 +1,24 @@
+{
+  "name": "Shadow Demon",
+  "category": "Demon",
+  "description": "A nightmare made flesh, formed of living darkness, attacking from the shadows with deadly precision.",
+  "stats": {
+    "strength": { "min": 10, "max": 14 },
+    "dexterity": { "min": 16, "max": 20 },
+    "intelligence": { "min": 12, "max": 16 },
+    "constitution": { "min": 10, "max": 14 }
+  },
+  "abilities": [
+    "Shadow Step",
+    "Nightmare Claw",
+    "Dark Explosion"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 3, "damageMax": 5 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Occasionally drops shadow essence or cursed daggers"
+  },
+  "aiProfile": "assassin"
+}

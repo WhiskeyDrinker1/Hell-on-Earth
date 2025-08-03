@@ -1,0 +1,31 @@
+{
+  "itemRegistry": {
+    // --- HELMETS ---
+    "helmet_leather_cap": { "name": "Leather Cap", "type": "helmet", "rarity": "common", "tags": ["lightArmor"], "armorClass": 1, "weight": 90, "worldLimit": 100 },
+    "helmet_iron": { "name": "Iron Helmet", "type": "helmet", "rarity": "common", "tags": ["mediumArmor"], "armorClass": 2, "weight": 70, "worldLimit": 80 },
+    "helmet_fullplate": { "name": "Fullplate Helm", "type": "helmet", "rarity": "uncommon", "tags": ["heavyArmor"], "armorClass": 3, "weight": 50, "worldLimit": 50 },
+    "helmet_dragonbone": { "name": "Dragonbone Helmet", "type": "helmet", "rarity": "rare", "tags": ["magicResist","heavyArmor"], "armorClass": 4, "weight": 20, "worldLimit": 10 },
+    "helmet_unique_01": { "reserved": true }, "helmet_unique_02": { "reserved": true },
+    "helmet_unique_03": { "reserved": true }, "helmet_unique_04": { "reserved": true },
+    "helmet_unique_05": { "reserved": true },
+
+    // --- CROWNS & CIRCLET ---
+    "crown_of_authority": { "name": "Crown of Authority", "type": "crown", "rarity": "rare", "tags": ["charismaBoost"], "armorClass": 0, "weight": 15, "worldLimit": 5 },
+    "circlet_of_wisdom": { "name": "Circlet of Wisdom", "type": "circlet", "rarity": "uncommon", "tags": ["intelligenceBoost"], "armorClass": 0, "weight": 20, "worldLimit": 8 },
+    "crown_unique_01": { "reserved": true }, "circlet_unique_01": { "reserved": true },
+    "circlet_unique_02": { "reserved": true }, "crown_unique_02": { "reserved": true },
+
+    // --- MASKS & SPECIALTY HEADGEAR ---
+    "mask_of_intimidation": { "name": "Mask of Intimidation", "type": "mask", "rarity": "uncommon", "tags": ["fearAura"], "armorClass": 0, "weight": 25, "worldLimit": 12 },
+    "mask_of_silence": { "name": "Mask of Silence", "type": "mask", "rarity": "rare", "tags": ["stealth","magicSilence"], "armorClass": 0, "weight": 15, "worldLimit": 6 },
+    "mask_unique_01": { "reserved": true }, "mask_unique_02": { "reserved": true },
+    "mask_unique_03": { "reserved": true }, "mask_unique_04": { "reserved": true },
+    "mask_unique_05": { "reserved": true }
+  },
+
+  "gearPools": {
+    "helmets": ["helmet_leather_cap","helmet_iron","helmet_fullplate","helmet_dragonbone"],
+    "crowns": ["crown_of_authority","circlet_of_wisdom"],
+    "masks": ["mask_of_intimidation","mask_of_silence"]
+  }
+}

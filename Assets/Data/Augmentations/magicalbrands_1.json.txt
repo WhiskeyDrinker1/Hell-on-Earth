@@ -1,0 +1,179 @@
+{
+  "brands": [
+    {
+      "name": "Brand of Emberlight",
+      "effect": "Provides constant soft illumination (equivalent to torchlight) in a 10 ft radius.",
+      "activation": "Always active",
+      "penalty": "Slight warmth discomfort (-1 stamina regen in hot environments)",
+      "synergyTags": ["Light", "Fire"]
+    },
+    {
+      "name": "Brand of Frostward",
+      "effect": "Increases resistance to cold damage by 20%.",
+      "activation": "Passive",
+      "penalty": "Slight vulnerability to fire damage (+5%)",
+      "synergyTags": ["Cold", "Ward"]
+    },
+    {
+      "name": "Brand of Vital Surge",
+      "effect": "+5% max health, glows faintly when healing.",
+      "activation": "Passive",
+      "penalty": "Healing potions cost +10% more",
+      "synergyTags": ["Healing", "Vitality"]
+    },
+    {
+      "name": "Brand of Whispered Steps",
+      "effect": "+10 stealth, silent footfalls when crouched.",
+      "activation": "Glows faint green while crouched",
+      "penalty": "Reduced sprint speed (-2%)",
+      "synergyTags": ["Stealth", "Mobility"]
+    },
+    {
+      "name": "Brand of Emberlash",
+      "effect": "Unlocks ability to deal minor fire damage on unarmed strikes.",
+      "activation": "Activates when striking (faint orange glow)",
+      "penalty": "Slight chance of accidental burns when interacting with flammable objects",
+      "synergyTags": ["Fire", "Offense"]
+    },
+    {
+      "name": "Brand of Arcane Sight",
+      "effect": "Detects nearby magical items within 15 ft.",
+      "activation": "Pulses purple when magic is nearby",
+      "penalty": "Slight eye strain (-1 perception after extended use)",
+      "synergyTags": ["Magic", "Perception"]
+    },
+    {
+      "name": "Brand of Iron Skin",
+      "effect": "+2 physical damage resistance.",
+      "activation": "Subtle gray glow when hit",
+      "penalty": "Reduced swimming speed (-5%)",
+      "synergyTags": ["Defense", "Physical"]
+    },
+    {
+      "name": "Brand of Soul Anchor",
+      "effect": "Reduces resurrection penalties by 50%.",
+      "activation": "Glows blue at death, fades after respawn",
+      "penalty": "Slight -1 stamina regen permanently",
+      "synergyTags": ["Death", "Spirit"]
+    },
+    {
+      "name": "Brand of Shadowmeld",
+      "effect": "Short invisibility (2 sec) when crouching still.",
+      "activation": "Glows dark purple when triggered",
+      "penalty": "Cooldown on invisibility (60 sec)",
+      "synergyTags": ["Stealth", "Illusion"]
+    },
+    {
+      "name": "Brand of Lifeblood",
+      "effect": "Regenerate 1% health per 10 seconds out of combat.",
+      "activation": "Soft crimson pulse when healing",
+      "penalty": "Max health -2%",
+      "synergyTags": ["Healing", "Regeneration"]
+    },
+    {
+      "name": "Brand of Quick Reflexes",
+      "effect": "+3 dodge chance bonus.",
+      "activation": "Glows faint yellow during dodge animation",
+      "penalty": "Slight -1 melee damage",
+      "synergyTags": ["Agility", "Defense"]
+    },
+    {
+      "name": "Brand of Tempest",
+      "effect": "Minor shockwave on melee crit hits.",
+      "activation": "Sparks blue during effect",
+      "penalty": "Increased fatigue cost (+3%)",
+      "synergyTags": ["Lightning", "Offense"]
+    },
+    {
+      "name": "Brand of Verdant Growth",
+      "effect": "Allows harvesting herbs more efficiently.",
+      "activation": "Glows green near harvestable plants",
+      "penalty": "Reduced combat damage (-1%)",
+      "synergyTags": ["Nature", "Utility"]
+    },
+    {
+      "name": "Brand of Stonebound",
+      "effect": "Increases carry capacity by 10%.",
+      "activation": "Glows faint brown while over 80% encumbrance",
+      "penalty": "Reduced sprint duration (-3%)",
+      "synergyTags": ["Utility", "Earth"]
+    },
+    {
+      "name": "Brand of Bloodfury",
+      "effect": "Deal +3% melee damage when health below 25%.",
+      "activation": "Glows crimson in low health",
+      "penalty": "Increased incoming damage by 5% during activation",
+      "synergyTags": ["Offense", "Berserk"]
+    },
+    {
+      "name": "Brand of Windwalker",
+      "effect": "Move 5% faster on open terrain.",
+      "activation": "Glows teal while sprinting",
+      "penalty": "Reduced stability (-2% knockback resistance)",
+      "synergyTags": ["Mobility", "Air"]
+    },
+    {
+      "name": "Brand of Silent Tongue",
+      "effect": "Allows whispering to be heard clearly within 20 ft radius.",
+      "activation": "Glows faint silver during use",
+      "penalty": "Slight charisma penalty (-1)",
+      "synergyTags": ["Utility", "Social"]
+    },
+    {
+      "name": "Brand of Emberforge",
+      "effect": "+2 weapon crafting success chance.",
+      "activation": "Glows orange when near forge",
+      "penalty": "Weapon durability decays 2% faster",
+      "synergyTags": ["Utility", "Fire"]
+    },
+    {
+      "name": "Brand of Boneguard",
+      "effect": "Reduces undead fear effects by 30%.",
+      "activation": "White glow near undead",
+      "penalty": "Slight vulnerability to holy damage (+2%)",
+      "synergyTags": ["Undead", "Defense"]
+    },
+    {
+      "name": "Brand of Deep Breath",
+      "effect": "Doubles breath holding time underwater.",
+      "activation": "Aqua blue glow underwater",
+      "penalty": "Reduced running endurance (-2%)",
+      "synergyTags": ["Water", "Utility"]
+    },
+    {
+      "name": "Brand of Dawn's Favor",
+      "effect": "Slight holy resistance +3%.",
+      "activation": "Glows bright gold in daylight",
+      "penalty": "Minor penalty to shadow spells (+2% cost)",
+      "synergyTags": ["Holy", "Light"]
+    },
+    {
+      "name": "Brand of Night Veil",
+      "effect": "+2 perception in darkness.",
+      "activation": "Dark violet shimmer at night",
+      "penalty": "Daytime vision slightly reduced (-1 perception)",
+      "synergyTags": ["Shadow", "Perception"]
+    },
+    {
+      "name": "Brand of Runebreak",
+      "effect": "Small chance to disrupt enemy spellcasting.",
+      "activation": "Pulses red when triggered",
+      "penalty": "Reduced mana regen (-2%)",
+      "synergyTags": ["Magic", "Disruption"]
+    },
+    {
+      "name": "Brand of Fleet Hands",
+      "effect": "5% faster item use speed.",
+      "activation": "Glows blue during item use",
+      "penalty": "Reduced two-handed weapon damage (-2%)",
+      "synergyTags": ["Utility", "Agility"]
+    },
+    {
+      "name": "Brand of Hollow Echo",
+      "effect": "Allows basic mimicry of environmental sounds.",
+      "activation": "Soft pulse when mimicking",
+      "penalty": "Minor fatigue cost after use",
+      "synergyTags": ["Stealth", "Utility"]
+    }
+  ]
+}

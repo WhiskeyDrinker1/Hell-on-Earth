@@ -1,0 +1,24 @@
+{
+  "name": "Hellhound",
+  "category": "Demon",
+  "description": "A demonic hound wreathed in fire, loyal only to infernal masters and hunters of the damned.",
+  "stats": {
+    "strength": { "min": 14, "max": 18 },
+    "dexterity": { "min": 12, "max": 16 },
+    "intelligence": { "min": 6, "max": 10 },
+    "constitution": { "min": 12, "max": 16 }
+  },
+  "abilities": [
+    "Flame Breath",
+    "Fiery Bite",
+    "Infernal Roar"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 2, "damageMax": 4 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Rare chance to drop infernal fangs or ember stones"
+  },
+  "aiProfile": "feral"
+}

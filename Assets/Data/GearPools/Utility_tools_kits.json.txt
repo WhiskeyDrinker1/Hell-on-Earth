@@ -1,0 +1,28 @@
+{
+  "itemRegistry": {
+    // --- BASIC ADVENTURING TOOLS ---
+    "torch": { "name": "Torch", "type": "utility", "rarity": "common", "tags": ["light"], "effect": "light_radius_small", "weight": 10, "worldLimit": 200 },
+    "lantern": { "name": "Lantern", "type": "utility", "rarity": "common", "tags": ["light"], "effect": "light_radius_medium", "weight": 15, "worldLimit": 100 },
+    "rope_50ft": { "name": "50ft Rope", "type": "utility", "rarity": "common", "tags": ["climbing","utility"], "effect": "allows_climb", "weight": 25, "worldLimit": 150 },
+    "grappling_hook": { "name": "Grappling Hook", "type": "utility", "rarity": "uncommon", "tags": ["climbing"], "effect": "enhanced_climb", "weight": 20, "worldLimit": 75 },
+    "lockpick_set": { "name": "Lockpick Set", "type": "utility", "rarity": "uncommon", "tags": ["lockpicking"], "effect": "unlock_mechanism", "weight": 5, "worldLimit": 100 },
+    "shovel": { "name": "Shovel", "type": "utility", "rarity": "common", "tags": ["digging"], "effect": "dig_terrain", "weight": 25, "worldLimit": 120 },
+    "pickaxe": { "name": "Pickaxe", "type": "utility", "rarity": "common", "tags": ["mining"], "effect": "mine_ore", "weight": 30, "worldLimit": 100 },
+
+    // --- CRAFTING & SPECIALIZED KITS ---
+    "alchemy_kit": { "name": "Alchemy Kit", "type": "kit", "rarity": "uncommon", "tags": ["crafting","alchemy"], "effect": "create_basic_potions", "weight": 40, "worldLimit": 50 },
+    "herbalism_kit": { "name": "Herbalism Kit", "type": "kit", "rarity": "uncommon", "tags": ["crafting","medicine"], "effect": "create_herbal_remedies", "weight": 35, "worldLimit": 50 },
+    "smithing_tools": { "name": "Smithing Tools", "type": "kit", "rarity": "uncommon", "tags": ["smithing"], "effect": "repair_metal", "weight": 50, "worldLimit": 40 },
+    "fishing_kit": { "name": "Fishing Kit", "type": "kit", "rarity": "common", "tags": ["foodGathering"], "effect": "catch_fish", "weight": 15, "worldLimit": 80 },
+    "climbing_kit": { "name": "Climbing Kit", "type": "kit", "rarity": "uncommon", "tags": ["climbing"], "effect": "safe_climb", "weight": 25, "worldLimit": 60 },
+
+    // --- UNIQUE PLACEHOLDERS ---
+    "utility_unique_01": { "reserved": true }, "utility_unique_02": { "reserved": true },
+    "kit_unique_01": { "reserved": true }, "kit_unique_02": { "reserved": true }
+  },
+
+  "gearPools": {
+    "basicTools": ["torch","lantern","rope_50ft","grappling_hook","lockpick_set","shovel","pickaxe"],
+    "craftingKits": ["alchemy_kit","herbalism_kit","smithing_tools","fishing_kit","climbing_kit"]
+  }
+}

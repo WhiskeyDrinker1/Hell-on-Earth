@@ -1,0 +1,179 @@
+{
+  "brands": [
+    {
+      "name": "Brand of Luminous Path",
+      "effect": "Emits soft light equal to a torch in darkness.",
+      "activation": "Constant golden glow when in dark areas",
+      "penalty": "Slight stealth penalty (-5%)",
+      "synergyTags": ["Light", "Utility"]
+    },
+    {
+      "name": "Brand of Silent Step",
+      "effect": "Reduces footstep noise by 15%.",
+      "activation": "Glows faint gray while crouching",
+      "penalty": "Slight speed reduction (-2%)",
+      "synergyTags": ["Stealth", "Mobility"]
+    },
+    {
+      "name": "Brand of Gale Rider",
+      "effect": "Increases mount speed by 10%.",
+      "activation": "Wind swirl effect around feet when mounted",
+      "penalty": "Ground movement speed reduced by -3% when unmounted",
+      "synergyTags": ["Mount", "Wind"]
+    },
+    {
+      "name": "Brand of Echo Guard",
+      "effect": "Grants +5% resistance to sonic damage.",
+      "activation": "Pulse of rippling rings when hit by sound",
+      "penalty": "Minor vulnerability to silence effects (+5%)",
+      "synergyTags": ["Sound", "Defense"]
+    },
+    {
+      "name": "Brand of Blood Oath",
+      "effect": "Killing blows heal for 5% of max HP (cooldown: 1 min).",
+      "activation": "Bright red glow when killing",
+      "penalty": "Reduces natural HP regen by 2%",
+      "synergyTags": ["Blood", "Survival"]
+    },
+    {
+      "name": "Brand of Star Seer",
+      "effect": "Slightly improves night vision (10% clarity).",
+      "activation": "Soft starlight shimmer in eyes",
+      "penalty": "Reduced vision in bright daylight (-3%)",
+      "synergyTags": ["Vision", "Utility"]
+    },
+    {
+      "name": "Brand of Shadowstep",
+      "effect": "Gain 1 sec of invisibility after a dodge roll (cooldown: 20 sec).",
+      "activation": "Fades into shadow briefly",
+      "penalty": "Stamina regen reduced by -2%",
+      "synergyTags": ["Stealth", "Mobility"]
+    },
+    {
+      "name": "Brand of Stone Anchor",
+      "effect": "Cannot be forcibly moved by knockback effects (10% resistance).",
+      "activation": "Brief gray ripple when pushed",
+      "penalty": "Jump height reduced by 5%",
+      "synergyTags": ["Earth", "Defense"]
+    },
+    {
+      "name": "Brand of Emberlash",
+      "effect": "Whip attacks deal +3 fire damage.",
+      "activation": "Whip glows with fiery strands",
+      "penalty": "Reduced cold resistance (-5%)",
+      "synergyTags": ["Fire", "Weapon"]
+    },
+    {
+      "name": "Brand of Iron Veil",
+      "effect": "Reduces bleed effects by 10%.",
+      "activation": "Shimmering iron hue on wounds",
+      "penalty": "Minor agility penalty (-1%)",
+      "synergyTags": ["Defense", "Bleed"]
+    },
+    {
+      "name": "Brand of Moonshade",
+      "effect": "Improves stealth at night (+10%).",
+      "activation": "Pale silver glow under moonlight",
+      "penalty": "Daytime charisma penalty (-2%)",
+      "synergyTags": ["Stealth", "Night"]
+    },
+    {
+      "name": "Brand of Infernal Pact",
+      "effect": "Fire resistance increased by 5%.",
+      "activation": "Glows crimson during fire exposure",
+      "penalty": "Holy-aligned NPCs distrust (-3 reputation)",
+      "synergyTags": ["Fire", "Dark"]
+    },
+    {
+      "name": "Brand of Verdant Growth",
+      "effect": "Herbal potions restore +5% more HP.",
+      "activation": "Green leafy glow when drinking potions",
+      "penalty": "Melee weapon damage reduced by -2%",
+      "synergyTags": ["Nature", "Healing"]
+    },
+    {
+      "name": "Brand of Spirit Echo",
+      "effect": "Communicate simple phrases with nearby spirits.",
+      "activation": "Light blue pulse when speaking",
+      "penalty": "Fright effect duration increased by 1 sec",
+      "synergyTags": ["Spirit", "Utility"]
+    },
+    {
+      "name": "Brand of Feral Claw",
+      "effect": "+5 unarmed claw attack damage (if claws equipped).",
+      "activation": "Hands glow sharp amber",
+      "penalty": "Weapon accuracy reduced (-2%)",
+      "synergyTags": ["Beast", "Offense"]
+    },
+    {
+      "name": "Brand of Tempest Surge",
+      "effect": "Lightning spells cost -5% mana.",
+      "activation": "Blue-white crackle during casting",
+      "penalty": "Earth resistance reduced (-5%)",
+      "synergyTags": ["Lightning", "Magic"]
+    },
+    {
+      "name": "Brand of Twilight Veil",
+      "effect": "Stealth detection radius reduced by 10%.",
+      "activation": "Dark purple shimmer when hidden",
+      "penalty": "Reduced daytime visibility (-3%)",
+      "synergyTags": ["Stealth", "Shadow"]
+    },
+    {
+      "name": "Brand of Ashen Breath",
+      "effect": "Reduces smoke inhalation damage by 20%.",
+      "activation": "Pale ash-colored aura when near smoke",
+      "penalty": "Fire vulnerability increased (+2%)",
+      "synergyTags": ["Smoke", "Defense"]
+    },
+    {
+      "name": "Brand of Iron Chain",
+      "effect": "Can drag heavier objects (+10% carry drag limit).",
+      "activation": "Metallic chain shimmer on arms",
+      "penalty": "Running speed reduced (-2%) when dragging",
+      "synergyTags": ["Strength", "Utility"]
+    },
+    {
+      "name": "Brand of Sapphire Sight",
+      "effect": "Can see magical glyphs and runes clearly.",
+      "activation": "Blue glow in eyes near glyphs",
+      "penalty": "Reduced general perception (-1%)",
+      "synergyTags": ["Arcane", "Vision"]
+    },
+    {
+      "name": "Brand of Emberforge",
+      "effect": "Crafting speed increased by 5% at forges.",
+      "activation": "Orange sparks around hands at workbenches",
+      "penalty": "Slight XP gain penalty from combat (-1%)",
+      "synergyTags": ["Crafting", "Fire"]
+    },
+    {
+      "name": "Brand of Ghoststep",
+      "effect": "Can walk across shallow water as solid ground.",
+      "activation": "Transparent ripple under feet",
+      "penalty": "Max stamina reduced (-2%)",
+      "synergyTags": ["Water", "Mobility"]
+    },
+    {
+      "name": "Brand of Crimson Edge",
+      "effect": "+2 bleed damage with edged weapons.",
+      "activation": "Blade glows faint red when striking",
+      "penalty": "Weapon repair cost increased by 5%",
+      "synergyTags": ["Bleed", "Weapon"]
+    },
+    {
+      "name": "Brand of Tethered Soul",
+      "effect": "Drop chance reduced by 10% on death.",
+      "activation": "White tether effect to body",
+      "penalty": "Respawn cooldown increased (+5 sec)",
+      "synergyTags": ["Death", "Utility"]
+    },
+    {
+      "name": "Brand of Howlbind",
+      "effect": "Can calm aggressive wolves/dogs (50% chance).",
+      "activation": "Soft silver wolf icon glow",
+      "penalty": "Reputation -2 with hunters",
+      "synergyTags": ["Beast", "Social"]
+    }
+  ]
+}

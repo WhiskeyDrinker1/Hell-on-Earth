@@ -1,0 +1,24 @@
+{
+  "name": "Wight",
+  "category": "Undead",
+  "description": "A powerful undead warrior infused with dark energy, capable of draining the life force of its enemies.",
+  "stats": {
+    "strength": { "min": 14, "max": 18 },
+    "dexterity": { "min": 10, "max": 14 },
+    "intelligence": { "min": 10, "max": 14 },
+    "constitution": { "min": 14, "max": 18 }
+  },
+  "abilities": [
+    "Life Drain",
+    "Dark Blade",
+    "Fear Aura"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 3, "damageMax": 6 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "May drop dark-forged weapons or cursed armor"
+  },
+  "aiProfile": "aggressive"
+}

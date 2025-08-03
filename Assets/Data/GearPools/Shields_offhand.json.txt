@@ -1,0 +1,39 @@
+{
+  "itemRegistry": {
+    // --- SHIELDS ---
+    "shield_wooden": { "name": "Wooden Shield", "type": "shield", "rarity": "common", "tags": ["defense"], "armorClass": 2, "weight": 80, "worldLimit": 100 },
+    "shield_iron": { "name": "Iron Shield", "type": "shield", "rarity": "common", "tags": ["defense"], "armorClass": 3, "weight": 60, "worldLimit": 75 },
+    "shield_tower": { "name": "Tower Shield", "type": "shield", "rarity": "uncommon", "tags": ["defense","heavy"], "armorClass": 4, "weight": 40, "worldLimit": 50 },
+    "shield_dragonscale": { "name": "Dragonscale Shield", "type": "shield", "rarity": "rare", "tags": ["magicResist"], "armorClass": 5, "weight": 20, "worldLimit": 10 },
+    "shield_unique_01": { "reserved": true }, "shield_unique_02": { "reserved": true },
+    "shield_unique_03": { "reserved": true }, "shield_unique_04": { "reserved": true },
+    "shield_unique_05": { "reserved": true },
+
+    // --- ORBS (MAGIC FOCUS) ---
+    "orb_of_minor_mana": { "name": "Orb of Minor Mana", "type": "orb", "rarity": "uncommon", "tags": ["manaRegen"], "weight": 50, "worldLimit": 30 },
+    "orb_of_arcane_power": { "name": "Orb of Arcane Power", "type": "orb", "rarity": "rare", "tags": ["arcane","manaBoost"], "weight": 20, "worldLimit": 10 },
+    "orb_unique_01": { "reserved": true }, "orb_unique_02": { "reserved": true },
+    "orb_unique_03": { "reserved": true }, "orb_unique_04": { "reserved": true },
+    "orb_unique_05": { "reserved": true },
+
+    // --- TOTEMS (DIVINE/PRIMAL FOCUS) ---
+    "totem_of_healing": { "name": "Totem of Healing", "type": "totem", "rarity": "rare", "tags": ["divine","healing"], "weight": 25, "worldLimit": 8 },
+    "totem_of_wrath": { "name": "Totem of Wrath", "type": "totem", "rarity": "rare", "tags": ["divine","attackBoost"], "weight": 25, "worldLimit": 8 },
+    "totem_unique_01": { "reserved": true }, "totem_unique_02": { "reserved": true },
+    "totem_unique_03": { "reserved": true }, "totem_unique_04": { "reserved": true },
+    "totem_unique_05": { "reserved": true },
+
+    // --- UTILITY OFFHAND (FLAVOR ITEMS) ---
+    "lantern_of_revealing": { "name": "Lantern of Revealing", "type": "utility", "rarity": "uncommon", "tags": ["utility","reveal"], "weight": 30, "worldLimit": 15 },
+    "spellbook_fragment": { "name": "Spellbook Fragment", "type": "utility", "rarity": "rare", "tags": ["spellEnhance"], "weight": 20, "worldLimit": 5 },
+    "utility_unique_01": { "reserved": true }, "utility_unique_02": { "reserved": true },
+    "utility_unique_03": { "reserved": true }
+  },
+
+  "gearPools": {
+    "shields": ["shield_wooden","shield_iron","shield_tower","shield_dragonscale"],
+    "orbs": ["orb_of_minor_mana","orb_of_arcane_power"],
+    "totems": ["totem_of_healing","totem_of_wrath"],
+    "utility": ["lantern_of_revealing","spellbook_fragment"]
+  }
+}

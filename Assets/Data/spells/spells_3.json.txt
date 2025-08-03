@@ -1,0 +1,229 @@
+{
+  "spells": [
+    {
+      "id": "spell_051",
+      "name": "Frost Armor",
+      "type": "Defensive",
+      "element": "Ice",
+      "baseLearningDifficulty": 9,
+      "moralCost": 1,
+      "description": "Encases the caster in a layer of frost, reducing damage taken."
+    },
+    {
+      "id": "spell_052",
+      "name": "Arcane Missiles",
+      "type": "Offensive",
+      "element": "Arcane",
+      "baseLearningDifficulty": 6,
+      "moralCost": 1,
+      "description": "Fires multiple arcane missiles at a target."
+    },
+    {
+      "id": "spell_053",
+      "name": "Greater Invisibility",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 12,
+      "moralCost": 2,
+      "description": "Makes the caster or an ally invisible until they attack."
+    },
+    {
+      "id": "spell_054",
+      "name": "Haste",
+      "type": "Buff",
+      "element": "Arcane",
+      "baseLearningDifficulty": 10,
+      "moralCost": 1,
+      "description": "Increases movement and attack speed temporarily."
+    },
+    {
+      "id": "spell_055",
+      "name": "Slow",
+      "type": "Debuff",
+      "element": "Arcane",
+      "baseLearningDifficulty": 8,
+      "moralCost": 1,
+      "description": "Slows an enemy's movement and attack speed."
+    },
+    {
+      "id": "spell_056",
+      "name": "Wall of Ice",
+      "type": "Defensive",
+      "element": "Ice",
+      "baseLearningDifficulty": 11,
+      "moralCost": 2,
+      "description": "Creates a wall of ice to block paths or attacks."
+    },
+    {
+      "id": "spell_057",
+      "name": "Lightning Bolt",
+      "type": "Offensive",
+      "element": "Lightning",
+      "baseLearningDifficulty": 9,
+      "moralCost": 2,
+      "description": "Shoots a powerful bolt of lightning at a single target."
+    },
+    {
+      "id": "spell_058",
+      "name": "Summon Elemental",
+      "type": "Summoning",
+      "element": "Elemental",
+      "baseLearningDifficulty": 13,
+      "moralCost": 3,
+      "description": "Summons an elemental to fight alongside the caster."
+    },
+    {
+      "id": "spell_059",
+      "name": "Vampiric Touch",
+      "type": "Offensive",
+      "element": "Necrotic",
+      "baseLearningDifficulty": 11,
+      "moralCost": 4,
+      "description": "Drains life from the target and heals the caster."
+    },
+    {
+      "id": "spell_060",
+      "name": "Poison Cloud",
+      "type": "Offensive",
+      "element": "Poison",
+      "baseLearningDifficulty": 8,
+      "moralCost": 3,
+      "description": "Releases a poisonous cloud that damages all inside."
+    },
+    {
+      "id": "spell_061",
+      "name": "Wind Walk",
+      "type": "Utility",
+      "element": "Air",
+      "baseLearningDifficulty": 10,
+      "moralCost": 1,
+      "description": "Allows the caster to move swiftly as if weightless."
+    },
+    {
+      "id": "spell_062",
+      "name": "Stone Skin",
+      "type": "Defensive",
+      "element": "Earth",
+      "baseLearningDifficulty": 9,
+      "moralCost": 2,
+      "description": "Hardens the skin, reducing physical damage."
+    },
+    {
+      "id": "spell_063",
+      "name": "Banish",
+      "type": "Control",
+      "element": "Holy",
+      "baseLearningDifficulty": 14,
+      "moralCost": -2,
+      "description": "Sends an extraplanar or summoned creature back to its home plane."
+    },
+    {
+      "id": "spell_064",
+      "name": "Illusory Clone",
+      "type": "Utility",
+      "element": "Illusion",
+      "baseLearningDifficulty": 12,
+      "moralCost": 1,
+      "description": "Creates a convincing illusory copy of the caster."
+    },
+    {
+      "id": "spell_065",
+      "name": "Curse of Weakness",
+      "type": "Debuff",
+      "element": "Shadow",
+      "baseLearningDifficulty": 7,
+      "moralCost": 3,
+      "description": "Weakens an enemy, reducing their damage output."
+    },
+    {
+      "id": "spell_066",
+      "name": "Mass Fear",
+      "type": "Control",
+      "element": "Shadow",
+      "baseLearningDifficulty": 12,
+      "moralCost": 4,
+      "description": "Instills fear into multiple enemies, causing them to flee."
+    },
+    {
+      "id": "spell_067",
+      "name": "Bless Weapon",
+      "type": "Buff",
+      "element": "Holy",
+      "baseLearningDifficulty": 8,
+      "moralCost": -2,
+      "description": "Imbues a weapon with holy energy, increasing damage against undead."
+    },
+    {
+      "id": "spell_068",
+      "name": "Entangle",
+      "type": "Control",
+      "element": "Nature",
+      "baseLearningDifficulty": 5,
+      "moralCost": 0,
+      "description": "Roots enemies to the ground with magical vines."
+    },
+    {
+      "id": "spell_069",
+      "name": "Nature’s Wrath",
+      "type": "Offensive",
+      "element": "Nature",
+      "baseLearningDifficulty": 10,
+      "moralCost": 2,
+      "description": "Summons thorns and vines to attack multiple enemies."
+    },
+    {
+      "id": "spell_070",
+      "name": "Sunbeam",
+      "type": "Offensive",
+      "element": "Light",
+      "baseLearningDifficulty": 12,
+      "moralCost": -1,
+      "description": "Fires a powerful ray of sunlight, burning undead and shadows."
+    },
+    {
+      "id": "spell_071",
+      "name": "Dark Pact",
+      "type": "Buff",
+      "element": "Necrotic",
+      "baseLearningDifficulty": 11,
+      "moralCost": 5,
+      "description": "Sacrifices life for increased magical power."
+    },
+    {
+      "id": "spell_072",
+      "name": "Mirror Image",
+      "type": "Defensive",
+      "element": "Illusion",
+      "baseLearningDifficulty": 7,
+      "moralCost": 0,
+      "description": "Creates illusory duplicates of the caster to confuse enemies."
+    },
+    {
+      "id": "spell_073",
+      "name": "Fire Nova",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 8,
+      "moralCost": 3,
+      "description": "Sends out a burst of fire in all directions."
+    },
+    {
+      "id": "spell_074",
+      "name": "Healing Spring",
+      "type": "Healing",
+      "element": "Nature",
+      "baseLearningDifficulty": 6,
+      "moralCost": -1,
+      "description": "Creates a spring of water that heals allies over time."
+    },
+    {
+      "id": "spell_075",
+      "name": "Spectral Chains",
+      "type": "Control",
+      "element": "Spirit",
+      "baseLearningDifficulty": 9,
+      "moralCost": 3,
+      "description": "Summons ethereal chains to bind enemies in place."
+    }
+  ]
+}

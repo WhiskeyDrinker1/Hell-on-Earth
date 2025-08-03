@@ -1,0 +1,24 @@
+{
+  "name": "Vampire",
+  "category": "Undead",
+  "description": "A predatory undead feeding on blood with enhanced strength, speed, and the ability to charm victims.",
+  "stats": {
+    "strength": { "min": 14, "max": 18 },
+    "dexterity": { "min": 16, "max": 20 },
+    "intelligence": { "min": 12, "max": 16 },
+    "constitution": { "min": 12, "max": 18 }
+  },
+  "abilities": [
+    "Life Drain",
+    "Bat Swarm",
+    "Hypnotic Gaze"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 2, "damageMax": 5 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Can drop enchanted cloaks, jewelry, or rings"
+  },
+  "aiProfile": "cunning"
+}

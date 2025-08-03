@@ -1,0 +1,229 @@
+{
+  "spells": [
+    {
+      "id": "spell_076",
+      "name": "Mind Spike",
+      "type": "Offensive",
+      "element": "Psychic",
+      "baseLearningDifficulty": 8,
+      "moralCost": 2,
+      "description": "Deals psychic damage and briefly reveals the target's thoughts."
+    },
+    {
+      "id": "spell_077",
+      "name": "Summon Familiar",
+      "type": "Summoning",
+      "element": "Arcane",
+      "baseLearningDifficulty": 5,
+      "moralCost": 0,
+      "description": "Summons a small magical companion to assist the caster."
+    },
+    {
+      "id": "spell_078",
+      "name": "Chain Lightning",
+      "type": "Offensive",
+      "element": "Lightning",
+      "baseLearningDifficulty": 11,
+      "moralCost": 3,
+      "description": "Strikes multiple enemies with arcs of lightning."
+    },
+    {
+      "id": "spell_079",
+      "name": "Meteor Swarm",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 15,
+      "moralCost": 5,
+      "description": "Summons multiple meteors to strike a large area."
+    },
+    {
+      "id": "spell_080",
+      "name": "Time Stop",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 20,
+      "moralCost": 7,
+      "description": "Stops time briefly, allowing the caster to act freely."
+    },
+    {
+      "id": "spell_081",
+      "name": "Mass Heal",
+      "type": "Healing",
+      "element": "Holy",
+      "baseLearningDifficulty": 13,
+      "moralCost": -3,
+      "description": "Heals all allies within range."
+    },
+    {
+      "id": "spell_082",
+      "name": "Earthquake",
+      "type": "Offensive",
+      "element": "Earth",
+      "baseLearningDifficulty": 14,
+      "moralCost": 4,
+      "description": "Shakes the ground violently, damaging and knocking down enemies."
+    },
+    {
+      "id": "spell_083",
+      "name": "Aura of Courage",
+      "type": "Buff",
+      "element": "Holy",
+      "baseLearningDifficulty": 7,
+      "moralCost": -1,
+      "description": "Inspires nearby allies, reducing fear effects."
+    },
+    {
+      "id": "spell_084",
+      "name": "Summon Undead",
+      "type": "Summoning",
+      "element": "Necrotic",
+      "baseLearningDifficulty": 12,
+      "moralCost": 5,
+      "description": "Raises undead minions from corpses."
+    },
+    {
+      "id": "spell_085",
+      "name": "Planar Rift",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 16,
+      "moralCost": 4,
+      "description": "Creates a temporary rift to another plane for travel."
+    },
+    {
+      "id": "spell_086",
+      "name": "Curse of Silence",
+      "type": "Control",
+      "element": "Shadow",
+      "baseLearningDifficulty": 9,
+      "moralCost": 2,
+      "description": "Prevents a target from casting spells."
+    },
+    {
+      "id": "spell_087",
+      "name": "Spirit Guardian",
+      "type": "Summoning",
+      "element": "Holy",
+      "baseLearningDifficulty": 10,
+      "moralCost": -2,
+      "description": "Summons a protective spirit to guard an ally."
+    },
+    {
+      "id": "spell_088",
+      "name": "Blood Boil",
+      "type": "Offensive",
+      "element": "Necrotic",
+      "baseLearningDifficulty": 11,
+      "moralCost": 5,
+      "description": "Causes intense pain and damage by heating the target's blood."
+    },
+    {
+      "id": "spell_089",
+      "name": "Shadowslip",
+      "type": "Utility",
+      "element": "Shadow",
+      "baseLearningDifficulty": 7,
+      "moralCost": 2,
+      "description": "Allows the caster to teleport a short distance between shadows."
+    },
+    {
+      "id": "spell_090",
+      "name": "Mass Confusion",
+      "type": "Control",
+      "element": "Psychic",
+      "baseLearningDifficulty": 12,
+      "moralCost": 3,
+      "description": "Causes all nearby enemies to attack randomly or flee."
+    },
+    {
+      "id": "spell_091",
+      "name": "Resurrection",
+      "type": "Utility",
+      "element": "Holy",
+      "baseLearningDifficulty": 18,
+      "moralCost": -5,
+      "description": "Brings a recently deceased ally back to life."
+    },
+    {
+      "id": "spell_092",
+      "name": "Antimagic Field",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 17,
+      "moralCost": 4,
+      "description": "Suppresses all magic in an area temporarily."
+    },
+    {
+      "id": "spell_093",
+      "name": "Doom",
+      "type": "Debuff",
+      "element": "Shadow",
+      "baseLearningDifficulty": 14,
+      "moralCost": 6,
+      "description": "Marks a target for inevitable death, increasing damage taken."
+    },
+    {
+      "id": "spell_094",
+      "name": "Ice Prison",
+      "type": "Control",
+      "element": "Ice",
+      "baseLearningDifficulty": 11,
+      "moralCost": 2,
+      "description": "Encases a target in ice, immobilizing them temporarily."
+    },
+    {
+      "id": "spell_095",
+      "name": "Holy Smite",
+      "type": "Offensive",
+      "element": "Holy",
+      "baseLearningDifficulty": 10,
+      "moralCost": -2,
+      "description": "Calls down a beam of holy energy to smite an enemy."
+    },
+    {
+      "id": "spell_096",
+      "name": "Flame Strike",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 10,
+      "moralCost": 3,
+      "description": "Strikes a target area with a column of fire."
+    },
+    {
+      "id": "spell_097",
+      "name": "Flesh to Stone",
+      "type": "Control",
+      "element": "Earth",
+      "baseLearningDifficulty": 15,
+      "moralCost": 3,
+      "description": "Turns the target partially or completely into stone."
+    },
+    {
+      "id": "spell_098",
+      "name": "Wish",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 25,
+      "moralCost": 10,
+      "description": "Allows the caster to alter reality itself, with unpredictable consequences."
+    },
+    {
+      "id": "spell_099",
+      "name": "Nether Swap",
+      "type": "Utility",
+      "element": "Shadow",
+      "baseLearningDifficulty": 10,
+      "moralCost": 2,
+      "description": "Swaps positions with another creature within line of sight."
+    },
+    {
+      "id": "spell_100",
+      "name": "Ethereal Jaunt",
+      "type": "Utility",
+      "element": "Spirit",
+      "baseLearningDifficulty": 12,
+      "moralCost": 2,
+      "description": "Shifts the caster into the Ethereal Plane for a short duration."
+    }
+  ]
+}

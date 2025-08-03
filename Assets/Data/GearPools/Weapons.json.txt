@@ -1,0 +1,119 @@
+{
+  "itemRegistry": {
+    // --- SWORDS ---
+    "iron_sword": { "name": "Iron Sword", "type": "weapon", "subtype": "sword", "tier": 1, "weight": 50, "tags": ["universal"], "worldLimit": null },
+    "steel_sword": { "name": "Steel Sword", "type": "weapon", "subtype": "sword", "tier": 2, "weight": 40, "tags": ["universal"], "worldLimit": null },
+    "elven_blade": { "name": "Elven Blade", "type": "weapon", "subtype": "sword", "tier": 3, "weight": 25, "tags": ["forest"], "worldLimit": null },
+    "dwarven_warblade": { "name": "Dwarven Warblade", "type": "weapon", "subtype": "sword", "tier": 3, "weight": 20, "tags": ["mountain"], "worldLimit": null },
+    "flamebrand": { "name": "Flamebrand", "type": "weapon", "subtype": "sword", "tier": 4, "weight": 10, "tags": ["volcanic", "underworld"], "worldLimit": 3 },
+    "frostfang": { "name": "Frostfang", "type": "weapon", "subtype": "sword", "tier": 4, "weight": 10, "tags": ["tundra"], "worldLimit": 2 },
+    "vorpal_sword": { "name": "Vorpal Sword", "type": "weapon", "subtype": "sword", "tier": 5, "weight": 5, "tags": ["universal"], "worldLimit": 1 },
+    // Sword Placeholders
+    "sword_unique_01": { "id": "sword_unique_01", "reserved": true },
+    "sword_unique_02": { "id": "sword_unique_02", "reserved": true },
+    "sword_unique_03": { "id": "sword_unique_03", "reserved": true },
+    "sword_unique_04": { "id": "sword_unique_04", "reserved": true },
+    "sword_unique_05": { "id": "sword_unique_05", "reserved": true },
+
+    // --- AXES ---
+    "hand_axe": { "name": "Hand Axe", "type": "weapon", "subtype": "axe", "tier": 1, "weight": 50, "tags": ["universal"], "worldLimit": null },
+    "battle_axe": { "name": "Battle Axe", "type": "weapon", "subtype": "axe", "tier": 2, "weight": 40, "tags": ["universal"], "worldLimit": null },
+    "dwarven_greataxe": { "name": "Dwarven Greataxe", "type": "weapon", "subtype": "axe", "tier": 3, "weight": 25, "tags": ["mountain"], "worldLimit": null },
+    "stormbreaker": { "name": "Stormbreaker", "type": "weapon", "subtype": "axe", "tier": 4, "weight": 10, "tags": ["storm", "mountain"], "worldLimit": 2 },
+    "soulreaver_axe": { "name": "Soulreaver Axe", "type": "weapon", "subtype": "axe", "tier": 5, "weight": 5, "tags": ["underworld"], "worldLimit": 1 },
+    // Axe Placeholders
+    "axe_unique_01": { "id": "axe_unique_01", "reserved": true },
+    "axe_unique_02": { "id": "axe_unique_02", "reserved": true },
+    "axe_unique_03": { "id": "axe_unique_03", "reserved": true },
+
+    // --- POLEARMS ---
+    "spear": { "name": "Spear", "type": "weapon", "subtype": "polearm", "tier": 1, "weight": 60, "tags": ["universal"], "worldLimit": null },
+    "halberd": { "name": "Halberd", "type": "weapon", "subtype": "polearm", "tier": 2, "weight": 40, "tags": ["universal"], "worldLimit": null },
+    "pike": { "name": "Pike", "type": "weapon", "subtype": "polearm", "tier": 3, "weight": 30, "tags": ["universal"], "worldLimit": null },
+    "dragonlance": { "name": "Dragonlance", "type": "weapon", "subtype": "polearm", "tier": 5, "weight": 5, "tags": ["mountain", "dragon"], "worldLimit": 1 },
+    // Polearm Placeholders
+    "polearm_unique_01": { "id": "polearm_unique_01", "reserved": true },
+    "polearm_unique_02": { "id": "polearm_unique_02", "reserved": true },
+
+    // --- BOWS ---
+    "short_bow": { "name": "Short Bow", "type": "weapon", "subtype": "bow", "tier": 1, "weight": 50, "tags": ["forest", "universal"], "worldLimit": null },
+    "long_bow": { "name": "Long Bow", "type": "weapon", "subtype": "bow", "tier": 2, "weight": 40, "tags": ["forest", "universal"], "worldLimit": null },
+    "elven_longbow": { "name": "Elven Longbow", "type": "weapon", "subtype": "bow", "tier": 3, "weight": 25, "tags": ["forest"], "worldLimit": null },
+    "darkwood_bow": { "name": "Darkwood Bow", "type": "weapon", "subtype": "bow", "tier": 4, "weight": 15, "tags": ["forest", "shadow"], "worldLimit": 2 },
+    "sylvan_warbow": { "name": "Sylvan Warbow", "type": "weapon", "subtype": "bow", "tier": 5, "weight": 5, "tags": ["forest"], "worldLimit": 1 },
+    // Bow Placeholders
+    "bow_unique_01": { "id": "bow_unique_01", "reserved": true },
+    "bow_unique_02": { "id": "bow_unique_02", "reserved": true },
+
+    // --- DAGGERS ---
+    "iron_dagger": { "name": "Iron Dagger", "type": "weapon", "subtype": "dagger", "tier": 1, "weight": 50, "tags": ["universal"], "worldLimit": null },
+    "steel_dagger": { "name": "Steel Dagger", "type": "weapon", "subtype": "dagger", "tier": 2, "weight": 40, "tags": ["universal"], "worldLimit": null },
+    "shadow_dagger": { "name": "Shadow Dagger", "type": "weapon", "subtype": "dagger", "tier": 4, "weight": 15, "tags": ["underworld"], "worldLimit": 2 },
+    "venomfang_dagger": { "name": "Venomfang Dagger", "type": "weapon", "subtype": "dagger", "tier": 5, "weight": 5, "tags": ["poison"], "worldLimit": 1 },
+    // Dagger Placeholders
+    "dagger_unique_01": { "id": "dagger_unique_01", "reserved": true },
+    "dagger_unique_02": { "id": "dagger_unique_02", "reserved": true },
+
+    // --- WHIPS ---
+    "leather_whip": { "name": "Leather Whip", "type": "weapon", "subtype": "whip", "tier": 1, "weight": 50, "tags": ["universal"], "worldLimit": null },
+    "chain_whip": { "name": "Chain Whip", "type": "weapon", "subtype": "whip", "tier": 2, "weight": 35, "tags": ["urban"], "worldLimit": null },
+    "flaming_whip": { "name": "Flaming Whip", "type": "weapon", "subtype": "whip", "tier": 4, "weight": 15, "tags": ["volcanic", "underworld"], "worldLimit": 2 },
+    "infernal_lash": { "name": "Infernal Lash", "type": "weapon", "subtype": "whip", "tier": 5, "weight": 5, "tags": ["underworld"], "worldLimit": 1 },
+    // Whip Placeholders
+    "whip_unique_01": { "id": "whip_unique_01", "reserved": true },
+    "whip_unique_02": { "id": "whip_unique_02", "reserved": true },
+
+    // --- EXOTICS ---
+    "chakram": { "name": "Chakram", "type": "weapon", "subtype": "exotic", "tier": 3, "weight": 20, "tags": ["desert"], "worldLimit": null },
+    "glaive": { "name": "Glaive", "type": "weapon", "subtype": "exotic", "tier": 4, "weight": 15, "tags": ["universal"], "worldLimit": null },
+    "soulblade": { "name": "Soulblade", "type": "weapon", "subtype": "exotic", "tier": 5, "weight": 5, "tags": ["underworld"], "worldLimit": 1 },
+    // Exotic Placeholders
+    "exotic_unique_01": { "id": "exotic_unique_01", "reserved": true }
+  },
+  "gearPools": {
+    "swords": {
+      "tier1": ["iron_sword"],
+      "tier2": ["steel_sword"],
+      "tier3": ["elven_blade", "dwarven_warblade"],
+      "tier4": ["flamebrand", "frostfang"],
+      "tier5": ["vorpal_sword"]
+    },
+    "axes": {
+      "tier1": ["hand_axe"],
+      "tier2": ["battle_axe"],
+      "tier3": ["dwarven_greataxe"],
+      "tier4": ["stormbreaker"],
+      "tier5": ["soulreaver_axe"]
+    },
+    "polearms": {
+      "tier1": ["spear"],
+      "tier2": ["halberd"],
+      "tier3": ["pike"],
+      "tier5": ["dragonlance"]
+    },
+    "bows": {
+      "tier1": ["short_bow"],
+      "tier2": ["long_bow"],
+      "tier3": ["elven_longbow"],
+      "tier4": ["darkwood_bow"],
+      "tier5": ["sylvan_warbow"]
+    },
+    "daggers": {
+      "tier1": ["iron_dagger"],
+      "tier2": ["steel_dagger"],
+      "tier4": ["shadow_dagger"],
+      "tier5": ["venomfang_dagger"]
+    },
+    "whips": {
+      "tier1": ["leather_whip"],
+      "tier2": ["chain_whip"],
+      "tier4": ["flaming_whip"],
+      "tier5": ["infernal_lash"]
+    },
+    "exotics": {
+      "tier3": ["chakram"],
+      "tier4": ["glaive"],
+      "tier5": ["soulblade"]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ghast",
+  "category": "Undead",
+  "description": "A foul, corpse-like undead with a paralyzing stench and vicious claws, more dangerous than common ghouls.",
+  "stats": {
+    "strength": { "min": 12, "max": 16 },
+    "dexterity": { "min": 10, "max": 14 },
+    "intelligence": { "min": 6, "max": 10 },
+    "constitution": { "min": 12, "max": 16 }
+  },
+  "abilities": [
+    "Paralyzing Claw",
+    "Fetid Stench",
+    "Ravenous Bite"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 1, "damageMax": 3 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Often carries decayed trinkets, bones, or cursed charms"
+  },
+  "aiProfile": "feral"
+}

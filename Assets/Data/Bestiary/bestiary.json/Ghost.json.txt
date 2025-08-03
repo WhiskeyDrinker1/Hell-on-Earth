@@ -1,0 +1,24 @@
+{
+  "name": "Ghost",
+  "category": "Undead",
+  "description": "The lingering spirit of the dead, bound to the mortal world by unfinished business or great sorrow.",
+  "stats": {
+    "strength": { "min": 4, "max": 8 },
+    "dexterity": { "min": 12, "max": 16 },
+    "intelligence": { "min": 10, "max": 14 },
+    "constitution": { "min": 6, "max": 10 }
+  },
+  "abilities": [
+    "Possession",
+    "Haunting Wail",
+    "Phantom Strike"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 1, "damageMax": 3 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Sometimes drops ethereal dust or rare spectral artifacts"
+  },
+  "aiProfile": "elusive"
+}

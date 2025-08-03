@@ -1,0 +1,229 @@
+{
+  "spells": [
+    {
+      "id": "spell_026",
+      "name": "Summon Familiar",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 8,
+      "moralCost": 0,
+      "description": "Summons a magical familiar to assist with minor tasks or combat."
+    },
+    {
+      "id": "spell_027",
+      "name": "Stone Fist",
+      "type": "Offensive",
+      "element": "Earth",
+      "baseLearningDifficulty": 5,
+      "moralCost": 1,
+      "description": "Covers the caster's fist in stone, increasing melee damage."
+    },
+    {
+      "id": "spell_028",
+      "name": "Gale Force",
+      "type": "Offensive",
+      "element": "Air",
+      "baseLearningDifficulty": 7,
+      "moralCost": 1,
+      "description": "Summons a strong gust of wind to knock back enemies."
+    },
+    {
+      "id": "spell_029",
+      "name": "Water Breathing",
+      "type": "Utility",
+      "element": "Water",
+      "baseLearningDifficulty": 4,
+      "moralCost": 0,
+      "description": "Allows breathing underwater for a limited duration."
+    },
+    {
+      "id": "spell_030",
+      "name": "Flame Wall",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 9,
+      "moralCost": 3,
+      "description": "Creates a wall of fire that damages all who pass through."
+    },
+    {
+      "id": "spell_031",
+      "name": "Mind Spike",
+      "type": "Offensive",
+      "element": "Psychic",
+      "baseLearningDifficulty": 8,
+      "moralCost": 2,
+      "description": "Inflicts psychic damage and temporarily disrupts spellcasting."
+    },
+    {
+      "id": "spell_032",
+      "name": "Detect Magic",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 2,
+      "moralCost": 0,
+      "description": "Reveals magical auras in the nearby area."
+    },
+    {
+      "id": "spell_033",
+      "name": "Shadow Step",
+      "type": "Utility",
+      "element": "Shadow",
+      "baseLearningDifficulty": 9,
+      "moralCost": 2,
+      "description": "Teleports the caster through shadows to a nearby location."
+    },
+    {
+      "id": "spell_034",
+      "name": "Holy Barrier",
+      "type": "Defensive",
+      "element": "Holy",
+      "baseLearningDifficulty": 10,
+      "moralCost": -3,
+      "description": "Erects a divine barrier that blocks incoming attacks."
+    },
+    {
+      "id": "spell_035",
+      "name": "Feral Roar",
+      "type": "Buff",
+      "element": "Nature",
+      "baseLearningDifficulty": 6,
+      "moralCost": 0,
+      "description": "Increases melee attack speed and morale of allies nearby."
+    },
+    {
+      "id": "spell_036",
+      "name": "Petrify",
+      "type": "Control",
+      "element": "Earth",
+      "baseLearningDifficulty": 11,
+      "moralCost": 3,
+      "description": "Turns an enemy partially to stone, immobilizing them briefly."
+    },
+    {
+      "id": "spell_037",
+      "name": "Rainstorm",
+      "type": "Utility",
+      "element": "Water",
+      "baseLearningDifficulty": 7,
+      "moralCost": 0,
+      "description": "Summons a rain cloud to douse flames and water crops."
+    },
+    {
+      "id": "spell_038",
+      "name": "Blinding Flash",
+      "type": "Offensive",
+      "element": "Light",
+      "baseLearningDifficulty": 6,
+      "moralCost": 1,
+      "description": "Emits a flash of light, blinding enemies temporarily."
+    },
+    {
+      "id": "spell_039",
+      "name": "Silence",
+      "type": "Control",
+      "element": "Arcane",
+      "baseLearningDifficulty": 8,
+      "moralCost": 1,
+      "description": "Prevents enemies in an area from casting spells."
+    },
+    {
+      "id": "spell_040",
+      "name": "Dispel Magic",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 7,
+      "moralCost": 0,
+      "description": "Removes magical effects from a single target or area."
+    },
+    {
+      "id": "spell_041",
+      "name": "Animate Dead",
+      "type": "Summoning",
+      "element": "Necrotic",
+      "baseLearningDifficulty": 12,
+      "moralCost": 5,
+      "description": "Raises a corpse as an undead servant."
+    },
+    {
+      "id": "spell_042",
+      "name": "Spirit Ward",
+      "type": "Defensive",
+      "element": "Holy",
+      "baseLearningDifficulty": 9,
+      "moralCost": -2,
+      "description": "Protects allies from undead and spirit attacks."
+    },
+    {
+      "id": "spell_043",
+      "name": "Earthquake",
+      "type": "Offensive",
+      "element": "Earth",
+      "baseLearningDifficulty": 14,
+      "moralCost": 4,
+      "description": "Shakes the ground violently, damaging all in range."
+    },
+    {
+      "id": "spell_044",
+      "name": "Chain Lightning",
+      "type": "Offensive",
+      "element": "Lightning",
+      "baseLearningDifficulty": 12,
+      "moralCost": 3,
+      "description": "Strikes a target with lightning that arcs to nearby enemies."
+    },
+    {
+      "id": "spell_045",
+      "name": "Mass Heal",
+      "type": "Healing",
+      "element": "Holy",
+      "baseLearningDifficulty": 13,
+      "moralCost": -3,
+      "description": "Heals all allies in a large area."
+    },
+    {
+      "id": "spell_046",
+      "name": "Shadow Veil",
+      "type": "Utility",
+      "element": "Shadow",
+      "baseLearningDifficulty": 8,
+      "moralCost": 2,
+      "description": "Cloaks the caster in shadows, improving stealth."
+    },
+    {
+      "id": "spell_047",
+      "name": "Polymorph",
+      "type": "Control",
+      "element": "Arcane",
+      "baseLearningDifficulty": 14,
+      "moralCost": 2,
+      "description": "Transforms a target into a harmless animal temporarily."
+    },
+    {
+      "id": "spell_048",
+      "name": "Meteor Strike",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 15,
+      "moralCost": 5,
+      "description": "Calls down a meteor from the sky for massive area damage."
+    },
+    {
+      "id": "spell_049",
+      "name": "Time Stop",
+      "type": "Control",
+      "element": "Arcane",
+      "baseLearningDifficulty": 16,
+      "moralCost": 6,
+      "description": "Stops time for everyone but the caster for a few seconds."
+    },
+    {
+      "id": "spell_050",
+      "name": "Resurrection",
+      "type": "Healing",
+      "element": "Holy",
+      "baseLearningDifficulty": 18,
+      "moralCost": -5,
+      "description": "Brings a recently dead ally back to life with partial health."
+    }
+  ]
+}

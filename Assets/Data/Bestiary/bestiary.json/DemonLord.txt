@@ -1,0 +1,74 @@
+{
+  "Name": "Demon Lord",
+  "Type": "Fiend",
+  "Subtypes": ["Demon", "Abyssal"],
+  "Alignment": "Chaotic Evil",
+  "Size": "Huge",
+  "HitDice": "25d12+150",
+  "HitPoints": "300–400",
+  "ArmorClass": 20,
+  "Speed": {
+    "Walk": 40,
+    "Fly": 60
+  },
+  "Attributes": {
+    "Strength": "24–28",
+    "Dexterity": "16–20",
+    "Constitution": "22–26",
+    "Intelligence": "18–22",
+    "Wisdom": "16–20",
+    "Charisma": "20–24"
+  },
+  "SavingThrows": {
+    "Strength": "+12",
+    "Constitution": "+11",
+    "Wisdom": "+9",
+    "Charisma": "+10"
+  },
+  "Skills": [
+    "Intimidation +12",
+    "Arcana +10",
+    "Perception +9"
+  ],
+  "DamageResistances": ["Cold", "Fire", "Lightning"],
+  "DamageImmunities": ["Poison"],
+  "ConditionImmunities": ["Poisoned", "Charmed", "Frightened"],
+  "Senses": ["Truesight 120 ft.", "Passive Perception 19"],
+  "Languages": ["Abyssal", "Telepathy 120 ft."],
+  "ChallengeRating": 21,
+  "Abilities": {
+    "HellfireBreath": {
+      "Description": "Exhales a 60 ft. cone of hellfire, dealing 15d6 fire damage (Dexterity save DC 21 for half).",
+      "Cooldown": "Recharge 5–6"
+    },
+    "Shadowstep": {
+      "Description": "Teleports up to 60 ft. to an unoccupied space it can see.",
+      "Cooldown": "Recharge 4–6"
+    },
+    "FiendishDominion": {
+      "Description": "Can command fiends within 60 ft. without requiring concentration.",
+      "Cooldown": "Passive"
+    },
+    "AbyssalCorruption": {
+      "Description": "Any creature hit by the Demon Lord’s melee attack must succeed on a DC 18 Constitution saving throw or take 2d6 necrotic damage and gain 1 level of corruption.",
+      "Cooldown": "Passive"
+    }
+  },
+  "ControlResistance": {
+    "Turnable": false,
+    "TurnResistance": "Immune to Turn Undead",
+    "Exorcisable": false
+  },
+  "LootPoolReference": "Abyssal_HighTier_Loot",
+  "Behavior": {
+    "Aggression": "Highly aggressive and unpredictable, thrives on chaos and destruction.",
+    "RetreatThreshold": "Never retreats unless magically banished.",
+    "Tactics": [
+      "Opens combat with HellfireBreath to scatter foes.",
+      "Shadowsteps to casters and ranged attackers.",
+      "Uses FiendishDominion to direct minions during battle."
+    ]
+  },
+  "Environment": ["Abyssal Rifts", "Desecrated Temples", "Volcanic Underworld"],
+  "Lore": "Demon Lords are towering fiends forged in the chaos of the Abyss. They crave power and destruction above all else, often commanding legions of demons. Each Demon Lord has a distinct personality and domain, making them powerful foes and potential arc-villains for any campaign."
+}

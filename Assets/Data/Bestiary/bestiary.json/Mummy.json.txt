@@ -1,0 +1,24 @@
+{
+  "name": "Mummy",
+  "category": "Undead",
+  "description": "An ancient corpse wrapped in enchanted bandages, imbued with a death curse that lingers long after destruction.",
+  "stats": {
+    "strength": { "min": 12, "max": 16 },
+    "dexterity": { "min": 6, "max": 10 },
+    "intelligence": { "min": 8, "max": 12 },
+    "constitution": { "min": 14, "max": 18 }
+  },
+  "abilities": [
+    "Rotting Fist",
+    "Death Curse",
+    "Dust Cloud"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 2, "damageMax": 4 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "May drop ancient relics or embalming tools"
+  },
+  "aiProfile": "relentless"
+}

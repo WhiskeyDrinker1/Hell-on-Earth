@@ -1,0 +1,179 @@
+{
+  "brands": [
+    {
+      "name": "Brand of Frostvein",
+      "effect": "Grants +5% cold resistance.",
+      "activation": "Frosty blue veins glow when cold-exposed",
+      "penalty": "Fire resistance reduced by 5%",
+      "synergyTags": ["Cold", "Defense"]
+    },
+    {
+      "name": "Brand of Emberfang",
+      "effect": "Adds +3 fire damage to unarmed attacks.",
+      "activation": "Fingers emit faint orange sparks",
+      "penalty": "Water resistance reduced by 3%",
+      "synergyTags": ["Fire", "Melee"]
+    },
+    {
+      "name": "Brand of Hollow Breath",
+      "effect": "Immune to suffocation in gas clouds (10s).",
+      "activation": "Soft green aura when exposed to gas",
+      "penalty": "Max HP reduced by 2%",
+      "synergyTags": ["Air", "Defense"]
+    },
+    {
+      "name": "Brand of Crimson Howl",
+      "effect": "Howl ability frightens small animals (radius 10m).",
+      "activation": "Red wolf mark flashes when howling",
+      "penalty": "Reputation -2 with Druids",
+      "synergyTags": ["Beast", "Social"]
+    },
+    {
+      "name": "Brand of Shatterfang",
+      "effect": "Blunt weapons deal +2 damage to bones.",
+      "activation": "Faint cracking sound effect when striking",
+      "penalty": "Weapon accuracy -1%",
+      "synergyTags": ["Bone", "Melee"]
+    },
+    {
+      "name": "Brand of Iron Will",
+      "effect": "Grants +5% fear resistance.",
+      "activation": "Dark steel shimmer when frightened",
+      "penalty": "Charisma -1%",
+      "synergyTags": ["Mind", "Defense"]
+    },
+    {
+      "name": "Brand of Bloodforge",
+      "effect": "Forging weapons uses 5% fewer materials.",
+      "activation": "Forge sparks effect on hands",
+      "penalty": "Durability loss increased by 2%",
+      "synergyTags": ["Crafting", "Fire"]
+    },
+    {
+      "name": "Brand of Mirage Step",
+      "effect": "Creates a faint afterimage when sprinting.",
+      "activation": "Trailing shadow image effect",
+      "penalty": "Stamina cost for sprinting +3%",
+      "synergyTags": ["Mobility", "Illusion"]
+    },
+    {
+      "name": "Brand of Gale Tongue",
+      "effect": "Speaks elemental wind language.",
+      "activation": "Soft wind whisper effect when speaking",
+      "penalty": "Loud noises distract (+1s focus delay)",
+      "synergyTags": ["Elemental", "Language"]
+    },
+    {
+      "name": "Brand of Titan Grip",
+      "effect": "Two-handed weapons swing +5% faster.",
+      "activation": "Arms glow bronze while attacking",
+      "penalty": "Dexterity -1%",
+      "synergyTags": ["Strength", "Melee"]
+    },
+    {
+      "name": "Brand of Lantern Heart",
+      "effect": "Illuminates a 5m area with faint light.",
+      "activation": "Heart mark glows continuously",
+      "penalty": "Stealth -10% while lit",
+      "synergyTags": ["Light", "Utility"]
+    },
+    {
+      "name": "Brand of Drowned Whisper",
+      "effect": "Can breathe underwater for 10s.",
+      "activation": "Blue glow on neck when submerged",
+      "penalty": "Lung capacity on land reduced by 2%",
+      "synergyTags": ["Water", "Utility"]
+    },
+    {
+      "name": "Brand of Emberwing",
+      "effect": "Increases glide distance when falling by 15%.",
+      "activation": "Faint wing flame effect when airborne",
+      "penalty": "Fall recovery -1s longer",
+      "synergyTags": ["Fire", "Mobility"]
+    },
+    {
+      "name": "Brand of Gloomveil",
+      "effect": "Reduces detection in shadow by 5%.",
+      "activation": "Purple haze effect in dim light",
+      "penalty": "Day vision clarity -3%",
+      "synergyTags": ["Stealth", "Shadow"]
+    },
+    {
+      "name": "Brand of Quickbind",
+      "effect": "Rope binding speed doubled.",
+      "activation": "Hands glow faint golden when binding",
+      "penalty": "Attack speed -2%",
+      "synergyTags": ["Utility", "Control"]
+    },
+    {
+      "name": "Brand of Star Forge",
+      "effect": "Weapons forged glow faintly and sell for 5% more.",
+      "activation": "Golden hammer effect during crafting",
+      "penalty": "Crafting time +2s",
+      "synergyTags": ["Crafting", "Trade"]
+    },
+    {
+      "name": "Brand of Silver Mark",
+      "effect": "Slightly damages undead on touch (1 dmg/sec).",
+      "activation": "Silver hand outline when touching undead",
+      "penalty": "Undead reputation -5",
+      "synergyTags": ["Holy", "Undead"]
+    },
+    {
+      "name": "Brand of Void Touch",
+      "effect": "Allows minor interaction with portals.",
+      "activation": "Purple ripple on hand when near rifts",
+      "penalty": "Sanity check difficulty +1%",
+      "synergyTags": ["Void", "Utility"]
+    },
+    {
+      "name": "Brand of Radiant Bloom",
+      "effect": "Nearby plants grow faster when idle.",
+      "activation": "Green petal glow on chest",
+      "penalty": "Increased insect aggression (+5%)",
+      "synergyTags": ["Nature", "Passive"]
+    },
+    {
+      "name": "Brand of Iron March",
+      "effect": "Marching speed with groups +5%.",
+      "activation": "Bootstep clang effect",
+      "penalty": "Sneak speed -5%",
+      "synergyTags": ["Military", "Mobility"]
+    },
+    {
+      "name": "Brand of Ember Vault",
+      "effect": "Jump height +10%.",
+      "activation": "Feet flare orange briefly when jumping",
+      "penalty": "Landing impact damage +1",
+      "synergyTags": ["Fire", "Mobility"]
+    },
+    {
+      "name": "Brand of Specter Chain",
+      "effect": "Summons a phantom chain to pull objects.",
+      "activation": "Ghostly chain animation when used",
+      "penalty": "Cooldown 15s, stamina cost +3%",
+      "synergyTags": ["Utility", "Specter"]
+    },
+    {
+      "name": "Brand of Heart Echo",
+      "effect": "Detects heartbeat of nearby living creatures.",
+      "activation": "Pulsing sound when near creatures",
+      "penalty": "Perception tasks -2% while active",
+      "synergyTags": ["Senses", "Utility"]
+    },
+    {
+      "name": "Brand of Ember Fang",
+      "effect": "Teeth deal +2 fire damage when biting.",
+      "activation": "Orange fang glow during bite",
+      "penalty": "Fire vulnerability +2%",
+      "synergyTags": ["Fire", "Melee"]
+    },
+    {
+      "name": "Brand of Frozen Veil",
+      "effect": "Ambient cold aura reduces nearby fire damage by 3%.",
+      "activation": "Thin frost aura visible",
+      "penalty": "Heat exhaustion threshold lowered by 5%",
+      "synergyTags": ["Cold", "Defense"]
+    }
+  ]
+}

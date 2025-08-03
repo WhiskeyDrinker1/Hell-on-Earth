@@ -1,0 +1,229 @@
+{
+  "spells": [
+    {
+      "id": "spell_001",
+      "name": "Firebolt",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 4,
+      "moralCost": 1,
+      "description": "Shoots a small bolt of fire at a target, causing minor fire damage."
+    },
+    {
+      "id": "spell_002",
+      "name": "Frost Shard",
+      "type": "Offensive",
+      "element": "Ice",
+      "baseLearningDifficulty": 5,
+      "moralCost": 1,
+      "description": "Launches a shard of ice, causing cold damage and a slight slow effect."
+    },
+    {
+      "id": "spell_003",
+      "name": "Arcane Missile",
+      "type": "Offensive",
+      "element": "Arcane",
+      "baseLearningDifficulty": 3,
+      "moralCost": 0,
+      "description": "A basic arcane missile for quick damage."
+    },
+    {
+      "id": "spell_004",
+      "name": "Spark",
+      "type": "Utility",
+      "element": "Lightning",
+      "baseLearningDifficulty": 2,
+      "moralCost": 0,
+      "description": "Generates a small spark for lighting flammable objects."
+    },
+    {
+      "id": "spell_005",
+      "name": "Minor Heal",
+      "type": "Healing",
+      "element": "Holy",
+      "baseLearningDifficulty": 4,
+      "moralCost": -1,
+      "description": "Heals a small amount of health on a target."
+    },
+    {
+      "id": "spell_006",
+      "name": "Light",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 2,
+      "moralCost": 0,
+      "description": "Creates a floating light orb for illumination."
+    },
+    {
+      "id": "spell_007",
+      "name": "Stone Skin",
+      "type": "Defensive",
+      "element": "Earth",
+      "baseLearningDifficulty": 6,
+      "moralCost": 0,
+      "description": "Temporarily increases physical defense by hardening the skin."
+    },
+    {
+      "id": "spell_008",
+      "name": "Wind Gust",
+      "type": "Utility",
+      "element": "Air",
+      "baseLearningDifficulty": 3,
+      "moralCost": 0,
+      "description": "Generates a small gust of wind to push lightweight objects."
+    },
+    {
+      "id": "spell_009",
+      "name": "Poison Spray",
+      "type": "Offensive",
+      "element": "Poison",
+      "baseLearningDifficulty": 5,
+      "moralCost": 2,
+      "description": "Releases a poisonous mist damaging enemies over time."
+    },
+    {
+      "id": "spell_010",
+      "name": "Cleanse",
+      "type": "Utility",
+      "element": "Holy",
+      "baseLearningDifficulty": 5,
+      "moralCost": -1,
+      "description": "Removes minor curses or poisons from a target."
+    },
+    {
+      "id": "spell_011",
+      "name": "Magic Shield",
+      "type": "Defensive",
+      "element": "Arcane",
+      "baseLearningDifficulty": 7,
+      "moralCost": 0,
+      "description": "Summons a shield of energy, reducing incoming magic damage."
+    },
+    {
+      "id": "spell_012",
+      "name": "Inferno Blast",
+      "type": "Offensive",
+      "element": "Fire",
+      "baseLearningDifficulty": 10,
+      "moralCost": 3,
+      "description": "A powerful blast of fire dealing area damage."
+    },
+    {
+      "id": "spell_013",
+      "name": "Water Surge",
+      "type": "Utility",
+      "element": "Water",
+      "baseLearningDifficulty": 5,
+      "moralCost": 0,
+      "description": "Controls a small flow of water for utility use."
+    },
+    {
+      "id": "spell_014",
+      "name": "Entangle",
+      "type": "Control",
+      "element": "Nature",
+      "baseLearningDifficulty": 6,
+      "moralCost": 0,
+      "description": "Roots a target in place using magical vines."
+    },
+    {
+      "id": "spell_015",
+      "name": "Minor Curse",
+      "type": "Offensive",
+      "element": "Shadow",
+      "baseLearningDifficulty": 4,
+      "moralCost": 2,
+      "description": "Applies a minor curse to a target reducing damage output."
+    },
+    {
+      "id": "spell_016",
+      "name": "Charm Beast",
+      "type": "Control",
+      "element": "Nature",
+      "baseLearningDifficulty": 8,
+      "moralCost": 0,
+      "description": "Temporarily charms a beast to fight on your side."
+    },
+    {
+      "id": "spell_017",
+      "name": "Holy Smite",
+      "type": "Offensive",
+      "element": "Holy",
+      "baseLearningDifficulty": 7,
+      "moralCost": -2,
+      "description": "Calls down holy energy to strike an enemy."
+    },
+    {
+      "id": "spell_018",
+      "name": "Dark Grasp",
+      "type": "Control",
+      "element": "Shadow",
+      "baseLearningDifficulty": 7,
+      "moralCost": 3,
+      "description": "A shadowy hand restrains an enemy briefly."
+    },
+    {
+      "id": "spell_019",
+      "name": "Levitate",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 8,
+      "moralCost": 0,
+      "description": "Lifts the caster or a small object into the air."
+    },
+    {
+      "id": "spell_020",
+      "name": "Shockwave",
+      "type": "Offensive",
+      "element": "Earth",
+      "baseLearningDifficulty": 6,
+      "moralCost": 1,
+      "description": "Sends a shockwave through the ground, knocking enemies down."
+    },
+    {
+      "id": "spell_021",
+      "name": "Haste",
+      "type": "Buff",
+      "element": "Air",
+      "baseLearningDifficulty": 6,
+      "moralCost": 0,
+      "description": "Increases the movement speed of a target."
+    },
+    {
+      "id": "spell_022",
+      "name": "Slow",
+      "type": "Debuff",
+      "element": "Ice",
+      "baseLearningDifficulty": 5,
+      "moralCost": 1,
+      "description": "Reduces the speed of an enemy."
+    },
+    {
+      "id": "spell_023",
+      "name": "Life Drain",
+      "type": "Offensive",
+      "element": "Shadow",
+      "baseLearningDifficulty": 7,
+      "moralCost": 4,
+      "description": "Drains life from an enemy and transfers it to the caster."
+    },
+    {
+      "id": "spell_024",
+      "name": "Mana Tap",
+      "type": "Utility",
+      "element": "Arcane",
+      "baseLearningDifficulty": 4,
+      "moralCost": 0,
+      "description": "Transfers mana from the environment to the caster."
+    },
+    {
+      "id": "spell_025",
+      "name": "Barkskin",
+      "type": "Defensive",
+      "element": "Nature",
+      "baseLearningDifficulty": 5,
+      "moralCost": 0,
+      "description": "Reinforces skin with bark, reducing damage taken."
+    }
+  ]
+}

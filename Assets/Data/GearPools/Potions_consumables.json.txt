@@ -1,0 +1,35 @@
+{
+  "itemRegistry": {
+    // --- POTIONS ---
+    "potion_minor_healing": { "name": "Potion of Minor Healing", "type": "potion", "rarity": "common", "tags": ["healing"], "effect": "heal_20hp", "weight": 10, "worldLimit": 200 },
+    "potion_major_healing": { "name": "Potion of Major Healing", "type": "potion", "rarity": "uncommon", "tags": ["healing"], "effect": "heal_50hp", "weight": 12, "worldLimit": 100 },
+    "potion_mana": { "name": "Potion of Mana", "type": "potion", "rarity": "uncommon", "tags": ["manaRestore"], "effect": "restore_30mp", "weight": 10, "worldLimit": 100 },
+    "potion_strength": { "name": "Potion of Strength", "type": "potion", "rarity": "rare", "tags": ["buff","strength"], "effect": "buff_strength_+3", "weight": 12, "worldLimit": 50 },
+    "potion_cure_poison": { "name": "Antidote", "type": "potion", "rarity": "common", "tags": ["curePoison"], "effect": "remove_poison", "weight": 8, "worldLimit": 75 },
+    "potion_unique_01": { "reserved": true }, "potion_unique_02": { "reserved": true },
+
+    // --- POISONS & TOXINS ---
+    "poison_basic": { "name": "Basic Weapon Poison", "type": "poison", "rarity": "common", "tags": ["weaponCoating"], "effect": "poison_damage_5x3turns", "weight": 5, "worldLimit": 100 },
+    "poison_deadly": { "name": "Deadly Toxin", "type": "poison", "rarity": "rare", "tags": ["weaponCoating"], "effect": "poison_damage_20x3turns", "weight": 5, "worldLimit": 30 },
+    "poison_paralytic": { "name": "Paralytic Poison", "type": "poison", "rarity": "rare", "tags": ["paralysis"], "effect": "paralyze_1turn", "weight": 5, "worldLimit": 25 },
+    "poison_unique_01": { "reserved": true },
+
+    // --- SCROLLS ---
+    "scroll_fireball": { "name": "Scroll of Fireball", "type": "scroll", "rarity": "uncommon", "tags": ["spellScroll"], "effect": "cast_fireball", "weight": 5, "worldLimit": 50 },
+    "scroll_teleport": { "name": "Scroll of Teleport", "type": "scroll", "rarity": "rare", "tags": ["spellScroll"], "effect": "cast_teleport", "weight": 5, "worldLimit": 20 },
+    "scroll_unique_01": { "reserved": true },
+
+    // --- CAMP SUPPLIES ---
+    "camp_ration": { "name": "Basic Camp Ration", "type": "camp", "rarity": "common", "tags": ["rest"], "effect": "restore_camp", "weight": 15, "worldLimit": 200 },
+    "camp_firekit": { "name": "Firestarter Kit", "type": "camp", "rarity": "common", "tags": ["rest"], "effect": "allow_campfire", "weight": 10, "worldLimit": 100 },
+    "camp_bedroll": { "name": "Traveler's Bedroll", "type": "camp", "rarity": "common", "tags": ["rest"], "effect": "improved_rest", "weight": 15, "worldLimit": 100 },
+    "camp_unique_01": { "reserved": true }
+  },
+
+  "gearPools": {
+    "potions": ["potion_minor_healing","potion_major_healing","potion_mana","potion_strength","potion_cure_poison"],
+    "poisons": ["poison_basic","poison_deadly","poison_paralytic"],
+    "scrolls": ["scroll_fireball","scroll_teleport"],
+    "campSupplies": ["camp_ration","camp_firekit","camp_bedroll"]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Skeleton",
+  "category": "Undead",
+  "description": "A reanimated skeleton warrior, weak individually but dangerous in groups.",
+  "stats": {
+    "strength": { "min": 10, "max": 14 },
+    "dexterity": { "min": 8, "max": 12 },
+    "intelligence": { "min": 2, "max": 4 },
+    "constitution": { "min": 8, "max": 12 }
+  },
+  "abilities": [
+    "Sword Slash",
+    "Shield Block"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 0, "damageMax": 2 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "May drop low-quality weapons and armor"
+  },
+  "aiProfile": "standard"
+}

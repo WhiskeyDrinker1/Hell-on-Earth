@@ -1,0 +1,24 @@
+{
+  "name": "Hellfire Elemental",
+  "category": "Elemental",
+  "description": "A swirling inferno of demonic fire, unleashed as a living weapon of destruction.",
+  "stats": {
+    "strength": { "min": 12, "max": 16 },
+    "dexterity": { "min": 10, "max": 14 },
+    "intelligence": { "min": 8, "max": 12 },
+    "constitution": { "min": 18, "max": 22 }
+  },
+  "abilities": [
+    "Flame Surge",
+    "Infernal Nova",
+    "Immolation Aura"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 5, "damageMax": 9 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Rare chance to drop molten cores or fire-infused crystals"
+  },
+  "aiProfile": "berserk"
+}

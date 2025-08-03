@@ -1,0 +1,254 @@
+{
+  "monster_spell_placeholders": [
+    {
+      "id": "MSP_001",
+      "name": "Placeholder Spell 1",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_002",
+      "name": "Placeholder Spell 2",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_003",
+      "name": "Placeholder Spell 3",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_004",
+      "name": "Placeholder Spell 4",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_005",
+      "name": "Placeholder Spell 5",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_006",
+      "name": "Placeholder Spell 6",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_007",
+      "name": "Placeholder Spell 7",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_008",
+      "name": "Placeholder Spell 8",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_009",
+      "name": "Placeholder Spell 9",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_010",
+      "name": "Placeholder Spell 10",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_011",
+      "name": "Placeholder Spell 11",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_012",
+      "name": "Placeholder Spell 12",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_013",
+      "name": "Placeholder Spell 13",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_014",
+      "name": "Placeholder Spell 14",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_015",
+      "name": "Placeholder Spell 15",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_016",
+      "name": "Placeholder Spell 16",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_017",
+      "name": "Placeholder Spell 17",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_018",
+      "name": "Placeholder Spell 18",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_019",
+      "name": "Placeholder Spell 19",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_020",
+      "name": "Placeholder Spell 20",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_021",
+      "name": "Placeholder Spell 21",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_022",
+      "name": "Placeholder Spell 22",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_023",
+      "name": "Placeholder Spell 23",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_024",
+      "name": "Placeholder Spell 24",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    },
+    {
+      "id": "MSP_025",
+      "name": "Placeholder Spell 25",
+      "description": "Reserved for future monster spell definition.",
+      "element": "Neutral",
+      "moral_cost": "None",
+      "reputation_effect": "None",
+      "learning_difficulty": 0,
+      "mastery_levels": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "Name": "Devil",
+  "Type": "Fiend",
+  "Subtypes": ["Devil", "Infernal"],
+  "Alignment": "Lawful Evil",
+  "Size": "Medium",
+  "HitDice": "12d8+24",
+  "HitPoints": 78,
+  "ArmorClass": 15,
+  "Speed": {
+    "Walk": 30,
+    "Fly": 40
+  },
+  "Attributes": {
+    "Strength": 16,
+    "Dexterity": 14,
+    "Constitution": 14,
+    "Intelligence": 12,
+    "Wisdom": 12,
+    "Charisma": 14
+  },
+  "SavingThrows": {
+    "Dexterity": "+5",
+    "Constitution": "+5",
+    "Wisdom": "+4"
+  },
+  "Skills": ["Deception +6", "Insight +4", "Perception +4", "Stealth +5"],
+  "DamageResistances": ["Cold", "Bludgeoning, Piercing, and Slashing from nonmagical attacks that aren’t silvered"],
+  "DamageImmunities": ["Fire", "Poison"],
+  "ConditionImmunities": ["Poisoned"],
+  "Senses": ["Darkvision 120 ft", "Passive Perception 14"],
+  "Languages": ["Infernal", "Telepathy 120 ft"],
+  "ChallengeRating": 5,
+  "Abilities": {
+    "Infernal Command": {
+      "Description": "All lesser devils within 30 ft gain advantage on saving throws against being frightened.",
+      "Cooldown": "Passive"
+    },
+    "Fire Whip": {
+      "Description": "Melee Weapon Attack: +6 to hit, reach 10 ft, one target. Hit: 12 (2d6+4) slashing damage plus 7 (2d6) fire damage.",
+      "Cooldown": "None"
+    },
+    "Hellfire Bolt": {
+      "Description": "Ranged Spell Attack: +5 to hit, range 60 ft, one target. Hit: 14 (3d6+4) fire damage and ignites flammable objects.",
+      "Cooldown": "Recharge 4-6"
+    }
+  },
+  "ControlResistance": {
+    "Turnable": false,
+    "TurnResistance": 8,
+    "Exorcisable": true,
+    "ExorcismDifficulty": "DC 18 Religion check using holy symbols and rites"
+  },
+  "LootTable": [
+    {
+      "Item": "Infernal Brand Fragment",
+      "Chance": 50
+    },
+    {
+      "Item": "Hellfire Weapon Shard",
+      "Chance": 20
+    },
+    {
+      "Item": "Rare Infernal Gemstone",
+      "Chance": 5
+    }
+  ],
+  "Behavior": {
+    "Aggression": "Actively hostile toward non-infernal life forms unless commanded otherwise.",
+    "RetreatThreshold": "Retreats if reduced below 25% HP unless under direct infernal command.",
+    "Tactics": [
+      "Prefers ambush tactics using flight.",
+      "Leverages fire-based abilities early in combat.",
+      "Attempts to capture rather than kill valuable targets."
+    ]
+  },
+  "Environment": ["Hellscapes", "Volcanic regions", "Infernal strongholds"],
+  "Lore": "Devils are lawful evil fiends that thrive on contracts, corruption, and conquest. Even a lesser devil is a dangerous foe, wielding infernal power and cunning intellect. Many are summoned by mortals seeking forbidden pacts."
+}

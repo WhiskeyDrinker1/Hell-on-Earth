@@ -1,0 +1,65 @@
+{
+  "Name": "Banshee",
+  "Type": "Undead",
+  "Subtypes": ["Spirit"],
+  "Alignment": "Chaotic Evil",
+  "Size": "Medium",
+  "HitDice": "10d8+30",
+  "HitPoints": "70–110",
+  "ArmorClass": 12,
+  "Speed": {
+    "Walk": 0,
+    "Fly": 40 (hover)
+  },
+  "Attributes": {
+    "Strength": "6–8",
+    "Dexterity": "14–16",
+    "Constitution": "12–14",
+    "Intelligence": "12–15",
+    "Wisdom": "14–16",
+    "Charisma": "17–19"
+  },
+  "SavingThrows": {
+    "Wisdom": "+5",
+    "Charisma": "+7"
+  },
+  "Skills": ["Perception +5", "Stealth +7"],
+  "DamageResistances": ["Acid", "Fire", "Lightning", "Thunder", "Bludgeoning, Piercing, and Slashing from Nonmagical Attacks"],
+  "DamageImmunities": ["Cold", "Necrotic", "Poison"],
+  "ConditionImmunities": ["Charmed", "Exhaustion", "Frightened", "Grappled", "Paralyzed", "Petrified", "Poisoned", "Prone", "Restrained"],
+  "Senses": ["Darkvision 60 ft", "Passive Perception 15"],
+  "Languages": ["Common, Elvish"],
+  "ChallengeRating": 6,
+  "Abilities": {
+    "Wail": {
+      "Description": "Once per day, all living creatures within 30 ft. must succeed on a DC 13 Constitution saving throw or drop to 0 hit points.",
+      "Cooldown": "1/day"
+    },
+    "Horrifying Visage": {
+      "Description": "Each non-undead creature within 60 ft. must succeed on a DC 13 Wisdom saving throw or be frightened for 1 minute.",
+      "Cooldown": "Recharge 5–6"
+    },
+    "Incorporeal Movement": {
+      "Description": "Can move through other creatures and objects as if they were difficult terrain.",
+      "Cooldown": "Passive"
+    }
+  },
+  "ControlResistance": {
+    "Turnable": true,
+    "TurnResistance": "Advantage on saving throws vs. Turn Undead",
+    "Exorcisable": true,
+    "ExorcismDifficulty": "Hard (DC 18 Wisdom [Religion] check)"
+  },
+  "LootPoolReference": "Undead_Spectral_Loot",
+  "Behavior": {
+    "Aggression": "Ambush predator; targets those with lowest Wisdom first.",
+    "RetreatThreshold": "Retreats only when bound location is destroyed or purified.",
+    "Tactics": [
+      "Opens with Horrifying Visage to scatter foes.",
+      "Uses Wail when multiple foes are grouped.",
+      "Focuses on isolated enemies, striking with chilling touch."
+    ]
+  },
+  "Environment": ["Haunted Ruins", "Ancient Battlefields", "Cursed Forests"],
+  "Lore": "A banshee is the tormented soul of a once-beautiful elf who failed to use her gifts for good. Condemned to eternal undeath, she wails over her lost beauty and corrupted soul. Many adventurers fear her voice more than her ghostly claws."
+}

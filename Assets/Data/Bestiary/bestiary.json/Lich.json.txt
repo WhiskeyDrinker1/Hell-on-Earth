@@ -1,0 +1,24 @@
+{
+  "name": "Lich",
+  "category": "Undead",
+  "description": "A powerful undead sorcerer who has bound its soul to a phylactery, granting it immortality at a terrible cost.",
+  "stats": {
+    "strength": { "min": 8, "max": 12 },
+    "dexterity": { "min": 10, "max": 14 },
+    "intelligence": { "min": 18, "max": 22 },
+    "constitution": { "min": 14, "max": 18 }
+  },
+  "abilities": [
+    "Necrotic Blast",
+    "Soul Drain",
+    "Raise Undead"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 4, "damageMax": 8 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Often carries ancient magical artifacts and enchanted staves"
+  },
+  "aiProfile": "strategic"
+}

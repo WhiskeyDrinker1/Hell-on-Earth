@@ -1,0 +1,24 @@
+{
+  "name": "Soul Eater",
+  "category": "Demon",
+  "description": "A horrific predator that devours the souls of its victims, leaving lifeless husks behind.",
+  "stats": {
+    "strength": { "min": 14, "max": 18 },
+    "dexterity": { "min": 12, "max": 16 },
+    "intelligence": { "min": 14, "max": 18 },
+    "constitution": { "min": 16, "max": 20 }
+  },
+  "abilities": [
+    "Soul Drain",
+    "Ethereal Dash",
+    "Piercing Shriek"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 4, "damageMax": 8 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Drops soul crystals or rare cursed runes"
+  },
+  "aiProfile": "predatory"
+}

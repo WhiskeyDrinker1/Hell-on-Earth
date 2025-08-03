@@ -1,0 +1,24 @@
+{
+  "name": "Harbinger of Death",
+  "category": "Demon",
+  "description": "A terrifying demon wielding an elemental scythe, heralding doom wherever it walks.",
+  "stats": {
+    "strength": { "min": 16, "max": 22 },
+    "dexterity": { "min": 14, "max": 18 },
+    "intelligence": { "min": 12, "max": 16 },
+    "constitution": { "min": 18, "max": 24 }
+  },
+  "abilities": [
+    "Elemental Scythe Slash",
+    "Soul Harvest",
+    "Death Aura"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 6, "damageMax": 12 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "May drop elemental scythe shards or dark relics"
+  },
+  "aiProfile": "elite"
+}

@@ -1,0 +1,2129 @@
+{
+  "itemRegistry": {
+    "sword_vorpal": {
+      "name": "Vorpal Sword",
+      "type": "weapon",
+      "rarity": "legendary",
+      "tags": [
+        "blade",
+        "decapitate"
+      ],
+      "effect": "on_crit_decapitate",
+      "weight": 30,
+      "worldLimit": 1,
+      "lore": "Forged in the abyss and sharpened by forgotten gods, a single stroke may sever more than flesh."
+    },
+    "whip_infernal_lash": {
+      "name": "Infernal Lash",
+      "type": "weapon",
+      "rarity": "legendary",
+      "tags": [
+        "whip",
+        "fire"
+      ],
+      "effect": "fire_damage + grapple",
+      "weight": 12,
+      "worldLimit": 1,
+      "lore": "A whip of flame and shadow, rumored to have bound demons during the first war."
+    },
+    "armor_dragonbone_plate": {
+      "name": "Dragonbone Plate",
+      "type": "armor",
+      "rarity": "legendary",
+      "tags": [
+        "heavy",
+        "dragon"
+      ],
+      "effect": "resist_fire_50%",
+      "weight": 75,
+      "worldLimit": 1,
+      "lore": "Forged from the bones of an ancient wyrm, impervious to dragonfire."
+    },
+    "cloak_starlight": {
+      "name": "Cloak of Starlight",
+      "type": "clothing",
+      "rarity": "legendary",
+      "tags": [
+        "stealth",
+        "light"
+      ],
+      "effect": "invisibility_3turns",
+      "weight": 5,
+      "worldLimit": 1,
+      "lore": "A cloak woven from captured moonbeams, vanishing its wearer under the night sky."
+    },
+    "ring_eternal_flame": {
+      "name": "Ring of Eternal Flame",
+      "type": "ring",
+      "rarity": "legendary",
+      "tags": [
+        "fire",
+        "immolation"
+      ],
+      "effect": "permanent_fire_aura",
+      "weight": 1,
+      "worldLimit": 1,
+      "lore": "A band that ignites the spirit and soul, searing all who approach."
+    },
+    "amulet_soulkeeper": {
+      "name": "Amulet of the Soulkeeper",
+      "type": "amulet",
+      "rarity": "unique",
+      "tags": [
+        "soultrap",
+        "dark"
+      ],
+      "effect": "capture_soul_on_kill",
+      "weight": 1,
+      "worldLimit": 3,
+      "lore": "The amulet hums softly with trapped whispers of the fallen."
+    },
+    "orb_chaos": {
+      "name": "Orb of Chaos",
+      "type": "artifact",
+      "rarity": "legendary",
+      "tags": [
+        "random_effects"
+      ],
+      "effect": "trigger_random_spell",
+      "weight": 10,
+      "worldLimit": 1,
+      "lore": "An unstable relic of forgotten gods; wielding it bends reality itself."
+    },
+    "unique_sword_placeholder_01": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_02": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_03": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_04": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_05": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_06": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_07": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_08": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_09": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_10": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_11": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_12": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_13": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_14": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_15": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_16": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_17": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_18": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_19": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_20": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_21": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_22": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_23": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_24": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_25": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_26": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_27": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_28": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_29": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_30": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_31": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_32": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_33": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_34": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_35": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_36": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_37": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_38": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_39": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_40": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_41": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_42": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_43": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_44": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_45": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_46": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_47": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_48": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_49": {
+      "reserved": true
+    },
+    "unique_sword_placeholder_50": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_01": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_02": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_03": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_04": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_05": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_06": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_07": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_08": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_09": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_10": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_11": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_12": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_13": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_14": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_15": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_16": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_17": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_18": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_19": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_20": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_21": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_22": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_23": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_24": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_25": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_26": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_27": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_28": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_29": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_30": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_31": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_32": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_33": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_34": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_35": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_36": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_37": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_38": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_39": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_40": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_41": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_42": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_43": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_44": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_45": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_46": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_47": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_48": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_49": {
+      "reserved": true
+    },
+    "unique_axe_placeholder_50": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_01": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_02": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_03": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_04": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_05": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_06": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_07": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_08": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_09": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_10": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_11": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_12": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_13": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_14": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_15": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_16": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_17": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_18": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_19": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_20": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_21": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_22": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_23": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_24": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_25": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_26": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_27": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_28": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_29": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_30": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_31": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_32": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_33": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_34": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_35": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_36": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_37": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_38": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_39": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_40": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_41": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_42": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_43": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_44": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_45": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_46": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_47": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_48": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_49": {
+      "reserved": true
+    },
+    "unique_mace_placeholder_50": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_01": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_02": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_03": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_04": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_05": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_06": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_07": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_08": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_09": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_10": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_11": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_12": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_13": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_14": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_15": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_16": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_17": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_18": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_19": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_20": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_21": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_22": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_23": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_24": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_25": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_26": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_27": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_28": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_29": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_30": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_31": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_32": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_33": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_34": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_35": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_36": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_37": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_38": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_39": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_40": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_41": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_42": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_43": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_44": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_45": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_46": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_47": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_48": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_49": {
+      "reserved": true
+    },
+    "unique_spear_placeholder_50": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_01": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_02": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_03": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_04": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_05": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_06": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_07": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_08": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_09": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_10": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_11": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_12": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_13": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_14": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_15": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_16": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_17": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_18": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_19": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_20": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_21": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_22": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_23": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_24": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_25": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_26": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_27": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_28": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_29": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_30": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_31": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_32": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_33": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_34": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_35": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_36": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_37": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_38": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_39": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_40": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_41": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_42": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_43": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_44": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_45": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_46": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_47": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_48": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_49": {
+      "reserved": true
+    },
+    "unique_whip_placeholder_50": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_01": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_02": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_03": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_04": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_05": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_06": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_07": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_08": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_09": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_10": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_11": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_12": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_13": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_14": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_15": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_16": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_17": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_18": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_19": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_20": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_21": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_22": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_23": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_24": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_25": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_26": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_27": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_28": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_29": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_30": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_31": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_32": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_33": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_34": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_35": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_36": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_37": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_38": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_39": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_40": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_41": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_42": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_43": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_44": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_45": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_46": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_47": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_48": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_49": {
+      "reserved": true
+    },
+    "unique_bow_placeholder_50": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_01": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_02": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_03": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_04": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_05": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_06": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_07": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_08": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_09": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_10": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_11": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_12": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_13": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_14": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_15": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_16": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_17": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_18": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_19": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_20": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_21": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_22": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_23": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_24": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_25": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_26": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_27": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_28": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_29": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_30": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_31": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_32": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_33": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_34": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_35": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_36": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_37": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_38": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_39": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_40": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_41": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_42": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_43": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_44": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_45": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_46": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_47": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_48": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_49": {
+      "reserved": true
+    },
+    "unique_armor_placeholder_50": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_01": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_02": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_03": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_04": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_05": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_06": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_07": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_08": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_09": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_10": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_11": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_12": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_13": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_14": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_15": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_16": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_17": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_18": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_19": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_20": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_21": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_22": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_23": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_24": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_25": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_26": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_27": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_28": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_29": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_30": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_31": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_32": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_33": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_34": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_35": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_36": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_37": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_38": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_39": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_40": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_41": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_42": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_43": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_44": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_45": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_46": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_47": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_48": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_49": {
+      "reserved": true
+    },
+    "unique_shield_placeholder_50": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_01": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_02": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_03": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_04": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_05": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_06": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_07": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_08": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_09": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_10": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_11": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_12": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_13": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_14": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_15": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_16": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_17": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_18": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_19": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_20": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_21": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_22": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_23": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_24": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_25": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_26": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_27": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_28": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_29": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_30": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_31": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_32": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_33": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_34": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_35": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_36": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_37": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_38": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_39": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_40": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_41": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_42": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_43": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_44": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_45": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_46": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_47": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_48": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_49": {
+      "reserved": true
+    },
+    "unique_accessory_placeholder_50": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_01": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_02": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_03": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_04": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_05": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_06": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_07": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_08": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_09": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_10": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_11": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_12": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_13": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_14": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_15": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_16": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_17": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_18": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_19": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_20": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_21": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_22": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_23": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_24": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_25": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_26": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_27": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_28": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_29": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_30": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_31": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_32": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_33": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_34": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_35": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_36": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_37": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_38": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_39": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_40": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_41": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_42": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_43": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_44": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_45": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_46": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_47": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_48": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_49": {
+      "reserved": true
+    },
+    "unique_artifact_placeholder_50": {
+      "reserved": true
+    }
+  },
+  "gearPools": {
+    "legendaryWeapons": [
+      "sword_vorpal",
+      "whip_infernal_lash"
+    ],
+    "legendaryArmor": [
+      "armor_dragonbone_plate",
+      "cloak_starlight"
+    ],
+    "legendaryAccessories": [
+      "ring_eternal_flame",
+      "amulet_soulkeeper",
+      "orb_chaos"
+    ],
+    "swordPlaceholders": [
+      "unique_sword_placeholder_01",
+      "unique_sword_placeholder_02",
+      "unique_sword_placeholder_03",
+      "unique_sword_placeholder_04",
+      "unique_sword_placeholder_05",
+      "unique_sword_placeholder_06",
+      "unique_sword_placeholder_07",
+      "unique_sword_placeholder_08",
+      "unique_sword_placeholder_09",
+      "unique_sword_placeholder_10",
+      "unique_sword_placeholder_11",
+      "unique_sword_placeholder_12",
+      "unique_sword_placeholder_13",
+      "unique_sword_placeholder_14",
+      "unique_sword_placeholder_15",
+      "unique_sword_placeholder_16",
+      "unique_sword_placeholder_17",
+      "unique_sword_placeholder_18",
+      "unique_sword_placeholder_19",
+      "unique_sword_placeholder_20",
+      "unique_sword_placeholder_21",
+      "unique_sword_placeholder_22",
+      "unique_sword_placeholder_23",
+      "unique_sword_placeholder_24",
+      "unique_sword_placeholder_25",
+      "unique_sword_placeholder_26",
+      "unique_sword_placeholder_27",
+      "unique_sword_placeholder_28",
+      "unique_sword_placeholder_29",
+      "unique_sword_placeholder_30",
+      "unique_sword_placeholder_31",
+      "unique_sword_placeholder_32",
+      "unique_sword_placeholder_33",
+      "unique_sword_placeholder_34",
+      "unique_sword_placeholder_35",
+      "unique_sword_placeholder_36",
+      "unique_sword_placeholder_37",
+      "unique_sword_placeholder_38",
+      "unique_sword_placeholder_39",
+      "unique_sword_placeholder_40",
+      "unique_sword_placeholder_41",
+      "unique_sword_placeholder_42",
+      "unique_sword_placeholder_43",
+      "unique_sword_placeholder_44",
+      "unique_sword_placeholder_45",
+      "unique_sword_placeholder_46",
+      "unique_sword_placeholder_47",
+      "unique_sword_placeholder_48",
+      "unique_sword_placeholder_49",
+      "unique_sword_placeholder_50"
+    ],
+    "axePlaceholders": [
+      "unique_axe_placeholder_01",
+      "unique_axe_placeholder_02",
+      "unique_axe_placeholder_03",
+      "unique_axe_placeholder_04",
+      "unique_axe_placeholder_05",
+      "unique_axe_placeholder_06",
+      "unique_axe_placeholder_07",
+      "unique_axe_placeholder_08",
+      "unique_axe_placeholder_09",
+      "unique_axe_placeholder_10",
+      "unique_axe_placeholder_11",
+      "unique_axe_placeholder_12",
+      "unique_axe_placeholder_13",
+      "unique_axe_placeholder_14",
+      "unique_axe_placeholder_15",
+      "unique_axe_placeholder_16",
+      "unique_axe_placeholder_17",
+      "unique_axe_placeholder_18",
+      "unique_axe_placeholder_19",
+      "unique_axe_placeholder_20",
+      "unique_axe_placeholder_21",
+      "unique_axe_placeholder_22",
+      "unique_axe_placeholder_23",
+      "unique_axe_placeholder_24",
+      "unique_axe_placeholder_25",
+      "unique_axe_placeholder_26",
+      "unique_axe_placeholder_27",
+      "unique_axe_placeholder_28",
+      "unique_axe_placeholder_29",
+      "unique_axe_placeholder_30",
+      "unique_axe_placeholder_31",
+      "unique_axe_placeholder_32",
+      "unique_axe_placeholder_33",
+      "unique_axe_placeholder_34",
+      "unique_axe_placeholder_35",
+      "unique_axe_placeholder_36",
+      "unique_axe_placeholder_37",
+      "unique_axe_placeholder_38",
+      "unique_axe_placeholder_39",
+      "unique_axe_placeholder_40",
+      "unique_axe_placeholder_41",
+      "unique_axe_placeholder_42",
+      "unique_axe_placeholder_43",
+      "unique_axe_placeholder_44",
+      "unique_axe_placeholder_45",
+      "unique_axe_placeholder_46",
+      "unique_axe_placeholder_47",
+      "unique_axe_placeholder_48",
+      "unique_axe_placeholder_49",
+      "unique_axe_placeholder_50"
+    ],
+    "macePlaceholders": [
+      "unique_mace_placeholder_01",
+      "unique_mace_placeholder_02",
+      "unique_mace_placeholder_03",
+      "unique_mace_placeholder_04",
+      "unique_mace_placeholder_05",
+      "unique_mace_placeholder_06",
+      "unique_mace_placeholder_07",
+      "unique_mace_placeholder_08",
+      "unique_mace_placeholder_09",
+      "unique_mace_placeholder_10",
+      "unique_mace_placeholder_11",
+      "unique_mace_placeholder_12",
+      "unique_mace_placeholder_13",
+      "unique_mace_placeholder_14",
+      "unique_mace_placeholder_15",
+      "unique_mace_placeholder_16",
+      "unique_mace_placeholder_17",
+      "unique_mace_placeholder_18",
+      "unique_mace_placeholder_19",
+      "unique_mace_placeholder_20",
+      "unique_mace_placeholder_21",
+      "unique_mace_placeholder_22",
+      "unique_mace_placeholder_23",
+      "unique_mace_placeholder_24",
+      "unique_mace_placeholder_25",
+      "unique_mace_placeholder_26",
+      "unique_mace_placeholder_27",
+      "unique_mace_placeholder_28",
+      "unique_mace_placeholder_29",
+      "unique_mace_placeholder_30",
+      "unique_mace_placeholder_31",
+      "unique_mace_placeholder_32",
+      "unique_mace_placeholder_33",
+      "unique_mace_placeholder_34",
+      "unique_mace_placeholder_35",
+      "unique_mace_placeholder_36",
+      "unique_mace_placeholder_37",
+      "unique_mace_placeholder_38",
+      "unique_mace_placeholder_39",
+      "unique_mace_placeholder_40",
+      "unique_mace_placeholder_41",
+      "unique_mace_placeholder_42",
+      "unique_mace_placeholder_43",
+      "unique_mace_placeholder_44",
+      "unique_mace_placeholder_45",
+      "unique_mace_placeholder_46",
+      "unique_mace_placeholder_47",
+      "unique_mace_placeholder_48",
+      "unique_mace_placeholder_49",
+      "unique_mace_placeholder_50"
+    ],
+    "spearPlaceholders": [
+      "unique_spear_placeholder_01",
+      "unique_spear_placeholder_02",
+      "unique_spear_placeholder_03",
+      "unique_spear_placeholder_04",
+      "unique_spear_placeholder_05",
+      "unique_spear_placeholder_06",
+      "unique_spear_placeholder_07",
+      "unique_spear_placeholder_08",
+      "unique_spear_placeholder_09",
+      "unique_spear_placeholder_10",
+      "unique_spear_placeholder_11",
+      "unique_spear_placeholder_12",
+      "unique_spear_placeholder_13",
+      "unique_spear_placeholder_14",
+      "unique_spear_placeholder_15",
+      "unique_spear_placeholder_16",
+      "unique_spear_placeholder_17",
+      "unique_spear_placeholder_18",
+      "unique_spear_placeholder_19",
+      "unique_spear_placeholder_20",
+      "unique_spear_placeholder_21",
+      "unique_spear_placeholder_22",
+      "unique_spear_placeholder_23",
+      "unique_spear_placeholder_24",
+      "unique_spear_placeholder_25",
+      "unique_spear_placeholder_26",
+      "unique_spear_placeholder_27",
+      "unique_spear_placeholder_28",
+      "unique_spear_placeholder_29",
+      "unique_spear_placeholder_30",
+      "unique_spear_placeholder_31",
+      "unique_spear_placeholder_32",
+      "unique_spear_placeholder_33",
+      "unique_spear_placeholder_34",
+      "unique_spear_placeholder_35",
+      "unique_spear_placeholder_36",
+      "unique_spear_placeholder_37",
+      "unique_spear_placeholder_38",
+      "unique_spear_placeholder_39",
+      "unique_spear_placeholder_40",
+      "unique_spear_placeholder_41",
+      "unique_spear_placeholder_42",
+      "unique_spear_placeholder_43",
+      "unique_spear_placeholder_44",
+      "unique_spear_placeholder_45",
+      "unique_spear_placeholder_46",
+      "unique_spear_placeholder_47",
+      "unique_spear_placeholder_48",
+      "unique_spear_placeholder_49",
+      "unique_spear_placeholder_50"
+    ],
+    "whipPlaceholders": [
+      "unique_whip_placeholder_01",
+      "unique_whip_placeholder_02",
+      "unique_whip_placeholder_03",
+      "unique_whip_placeholder_04",
+      "unique_whip_placeholder_05",
+      "unique_whip_placeholder_06",
+      "unique_whip_placeholder_07",
+      "unique_whip_placeholder_08",
+      "unique_whip_placeholder_09",
+      "unique_whip_placeholder_10",
+      "unique_whip_placeholder_11",
+      "unique_whip_placeholder_12",
+      "unique_whip_placeholder_13",
+      "unique_whip_placeholder_14",
+      "unique_whip_placeholder_15",
+      "unique_whip_placeholder_16",
+      "unique_whip_placeholder_17",
+      "unique_whip_placeholder_18",
+      "unique_whip_placeholder_19",
+      "unique_whip_placeholder_20",
+      "unique_whip_placeholder_21",
+      "unique_whip_placeholder_22",
+      "unique_whip_placeholder_23",
+      "unique_whip_placeholder_24",
+      "unique_whip_placeholder_25",
+      "unique_whip_placeholder_26",
+      "unique_whip_placeholder_27",
+      "unique_whip_placeholder_28",
+      "unique_whip_placeholder_29",
+      "unique_whip_placeholder_30",
+      "unique_whip_placeholder_31",
+      "unique_whip_placeholder_32",
+      "unique_whip_placeholder_33",
+      "unique_whip_placeholder_34",
+      "unique_whip_placeholder_35",
+      "unique_whip_placeholder_36",
+      "unique_whip_placeholder_37",
+      "unique_whip_placeholder_38",
+      "unique_whip_placeholder_39",
+      "unique_whip_placeholder_40",
+      "unique_whip_placeholder_41",
+      "unique_whip_placeholder_42",
+      "unique_whip_placeholder_43",
+      "unique_whip_placeholder_44",
+      "unique_whip_placeholder_45",
+      "unique_whip_placeholder_46",
+      "unique_whip_placeholder_47",
+      "unique_whip_placeholder_48",
+      "unique_whip_placeholder_49",
+      "unique_whip_placeholder_50"
+    ],
+    "bowPlaceholders": [
+      "unique_bow_placeholder_01",
+      "unique_bow_placeholder_02",
+      "unique_bow_placeholder_03",
+      "unique_bow_placeholder_04",
+      "unique_bow_placeholder_05",
+      "unique_bow_placeholder_06",
+      "unique_bow_placeholder_07",
+      "unique_bow_placeholder_08",
+      "unique_bow_placeholder_09",
+      "unique_bow_placeholder_10",
+      "unique_bow_placeholder_11",
+      "unique_bow_placeholder_12",
+      "unique_bow_placeholder_13",
+      "unique_bow_placeholder_14",
+      "unique_bow_placeholder_15",
+      "unique_bow_placeholder_16",
+      "unique_bow_placeholder_17",
+      "unique_bow_placeholder_18",
+      "unique_bow_placeholder_19",
+      "unique_bow_placeholder_20",
+      "unique_bow_placeholder_21",
+      "unique_bow_placeholder_22",
+      "unique_bow_placeholder_23",
+      "unique_bow_placeholder_24",
+      "unique_bow_placeholder_25",
+      "unique_bow_placeholder_26",
+      "unique_bow_placeholder_27",
+      "unique_bow_placeholder_28",
+      "unique_bow_placeholder_29",
+      "unique_bow_placeholder_30",
+      "unique_bow_placeholder_31",
+      "unique_bow_placeholder_32",
+      "unique_bow_placeholder_33",
+      "unique_bow_placeholder_34",
+      "unique_bow_placeholder_35",
+      "unique_bow_placeholder_36",
+      "unique_bow_placeholder_37",
+      "unique_bow_placeholder_38",
+      "unique_bow_placeholder_39",
+      "unique_bow_placeholder_40",
+      "unique_bow_placeholder_41",
+      "unique_bow_placeholder_42",
+      "unique_bow_placeholder_43",
+      "unique_bow_placeholder_44",
+      "unique_bow_placeholder_45",
+      "unique_bow_placeholder_46",
+      "unique_bow_placeholder_47",
+      "unique_bow_placeholder_48",
+      "unique_bow_placeholder_49",
+      "unique_bow_placeholder_50"
+    ],
+    "armorPlaceholders": [
+      "unique_armor_placeholder_01",
+      "unique_armor_placeholder_02",
+      "unique_armor_placeholder_03",
+      "unique_armor_placeholder_04",
+      "unique_armor_placeholder_05",
+      "unique_armor_placeholder_06",
+      "unique_armor_placeholder_07",
+      "unique_armor_placeholder_08",
+      "unique_armor_placeholder_09",
+      "unique_armor_placeholder_10",
+      "unique_armor_placeholder_11",
+      "unique_armor_placeholder_12",
+      "unique_armor_placeholder_13",
+      "unique_armor_placeholder_14",
+      "unique_armor_placeholder_15",
+      "unique_armor_placeholder_16",
+      "unique_armor_placeholder_17",
+      "unique_armor_placeholder_18",
+      "unique_armor_placeholder_19",
+      "unique_armor_placeholder_20",
+      "unique_armor_placeholder_21",
+      "unique_armor_placeholder_22",
+      "unique_armor_placeholder_23",
+      "unique_armor_placeholder_24",
+      "unique_armor_placeholder_25",
+      "unique_armor_placeholder_26",
+      "unique_armor_placeholder_27",
+      "unique_armor_placeholder_28",
+      "unique_armor_placeholder_29",
+      "unique_armor_placeholder_30",
+      "unique_armor_placeholder_31",
+      "unique_armor_placeholder_32",
+      "unique_armor_placeholder_33",
+      "unique_armor_placeholder_34",
+      "unique_armor_placeholder_35",
+      "unique_armor_placeholder_36",
+      "unique_armor_placeholder_37",
+      "unique_armor_placeholder_38",
+      "unique_armor_placeholder_39",
+      "unique_armor_placeholder_40",
+      "unique_armor_placeholder_41",
+      "unique_armor_placeholder_42",
+      "unique_armor_placeholder_43",
+      "unique_armor_placeholder_44",
+      "unique_armor_placeholder_45",
+      "unique_armor_placeholder_46",
+      "unique_armor_placeholder_47",
+      "unique_armor_placeholder_48",
+      "unique_armor_placeholder_49",
+      "unique_armor_placeholder_50"
+    ],
+    "shieldPlaceholders": [
+      "unique_shield_placeholder_01",
+      "unique_shield_placeholder_02",
+      "unique_shield_placeholder_03",
+      "unique_shield_placeholder_04",
+      "unique_shield_placeholder_05",
+      "unique_shield_placeholder_06",
+      "unique_shield_placeholder_07",
+      "unique_shield_placeholder_08",
+      "unique_shield_placeholder_09",
+      "unique_shield_placeholder_10",
+      "unique_shield_placeholder_11",
+      "unique_shield_placeholder_12",
+      "unique_shield_placeholder_13",
+      "unique_shield_placeholder_14",
+      "unique_shield_placeholder_15",
+      "unique_shield_placeholder_16",
+      "unique_shield_placeholder_17",
+      "unique_shield_placeholder_18",
+      "unique_shield_placeholder_19",
+      "unique_shield_placeholder_20",
+      "unique_shield_placeholder_21",
+      "unique_shield_placeholder_22",
+      "unique_shield_placeholder_23",
+      "unique_shield_placeholder_24",
+      "unique_shield_placeholder_25",
+      "unique_shield_placeholder_26",
+      "unique_shield_placeholder_27",
+      "unique_shield_placeholder_28",
+      "unique_shield_placeholder_29",
+      "unique_shield_placeholder_30",
+      "unique_shield_placeholder_31",
+      "unique_shield_placeholder_32",
+      "unique_shield_placeholder_33",
+      "unique_shield_placeholder_34",
+      "unique_shield_placeholder_35",
+      "unique_shield_placeholder_36",
+      "unique_shield_placeholder_37",
+      "unique_shield_placeholder_38",
+      "unique_shield_placeholder_39",
+      "unique_shield_placeholder_40",
+      "unique_shield_placeholder_41",
+      "unique_shield_placeholder_42",
+      "unique_shield_placeholder_43",
+      "unique_shield_placeholder_44",
+      "unique_shield_placeholder_45",
+      "unique_shield_placeholder_46",
+      "unique_shield_placeholder_47",
+      "unique_shield_placeholder_48",
+      "unique_shield_placeholder_49",
+      "unique_shield_placeholder_50"
+    ],
+    "accessoryPlaceholders": [
+      "unique_accessory_placeholder_01",
+      "unique_accessory_placeholder_02",
+      "unique_accessory_placeholder_03",
+      "unique_accessory_placeholder_04",
+      "unique_accessory_placeholder_05",
+      "unique_accessory_placeholder_06",
+      "unique_accessory_placeholder_07",
+      "unique_accessory_placeholder_08",
+      "unique_accessory_placeholder_09",
+      "unique_accessory_placeholder_10",
+      "unique_accessory_placeholder_11",
+      "unique_accessory_placeholder_12",
+      "unique_accessory_placeholder_13",
+      "unique_accessory_placeholder_14",
+      "unique_accessory_placeholder_15",
+      "unique_accessory_placeholder_16",
+      "unique_accessory_placeholder_17",
+      "unique_accessory_placeholder_18",
+      "unique_accessory_placeholder_19",
+      "unique_accessory_placeholder_20",
+      "unique_accessory_placeholder_21",
+      "unique_accessory_placeholder_22",
+      "unique_accessory_placeholder_23",
+      "unique_accessory_placeholder_24",
+      "unique_accessory_placeholder_25",
+      "unique_accessory_placeholder_26",
+      "unique_accessory_placeholder_27",
+      "unique_accessory_placeholder_28",
+      "unique_accessory_placeholder_29",
+      "unique_accessory_placeholder_30",
+      "unique_accessory_placeholder_31",
+      "unique_accessory_placeholder_32",
+      "unique_accessory_placeholder_33",
+      "unique_accessory_placeholder_34",
+      "unique_accessory_placeholder_35",
+      "unique_accessory_placeholder_36",
+      "unique_accessory_placeholder_37",
+      "unique_accessory_placeholder_38",
+      "unique_accessory_placeholder_39",
+      "unique_accessory_placeholder_40",
+      "unique_accessory_placeholder_41",
+      "unique_accessory_placeholder_42",
+      "unique_accessory_placeholder_43",
+      "unique_accessory_placeholder_44",
+      "unique_accessory_placeholder_45",
+      "unique_accessory_placeholder_46",
+      "unique_accessory_placeholder_47",
+      "unique_accessory_placeholder_48",
+      "unique_accessory_placeholder_49",
+      "unique_accessory_placeholder_50"
+    ],
+    "artifactPlaceholders": [
+      "unique_artifact_placeholder_01",
+      "unique_artifact_placeholder_02",
+      "unique_artifact_placeholder_03",
+      "unique_artifact_placeholder_04",
+      "unique_artifact_placeholder_05",
+      "unique_artifact_placeholder_06",
+      "unique_artifact_placeholder_07",
+      "unique_artifact_placeholder_08",
+      "unique_artifact_placeholder_09",
+      "unique_artifact_placeholder_10",
+      "unique_artifact_placeholder_11",
+      "unique_artifact_placeholder_12",
+      "unique_artifact_placeholder_13",
+      "unique_artifact_placeholder_14",
+      "unique_artifact_placeholder_15",
+      "unique_artifact_placeholder_16",
+      "unique_artifact_placeholder_17",
+      "unique_artifact_placeholder_18",
+      "unique_artifact_placeholder_19",
+      "unique_artifact_placeholder_20",
+      "unique_artifact_placeholder_21",
+      "unique_artifact_placeholder_22",
+      "unique_artifact_placeholder_23",
+      "unique_artifact_placeholder_24",
+      "unique_artifact_placeholder_25",
+      "unique_artifact_placeholder_26",
+      "unique_artifact_placeholder_27",
+      "unique_artifact_placeholder_28",
+      "unique_artifact_placeholder_29",
+      "unique_artifact_placeholder_30",
+      "unique_artifact_placeholder_31",
+      "unique_artifact_placeholder_32",
+      "unique_artifact_placeholder_33",
+      "unique_artifact_placeholder_34",
+      "unique_artifact_placeholder_35",
+      "unique_artifact_placeholder_36",
+      "unique_artifact_placeholder_37",
+      "unique_artifact_placeholder_38",
+      "unique_artifact_placeholder_39",
+      "unique_artifact_placeholder_40",
+      "unique_artifact_placeholder_41",
+      "unique_artifact_placeholder_42",
+      "unique_artifact_placeholder_43",
+      "unique_artifact_placeholder_44",
+      "unique_artifact_placeholder_45",
+      "unique_artifact_placeholder_46",
+      "unique_artifact_placeholder_47",
+      "unique_artifact_placeholder_48",
+      "unique_artifact_placeholder_49",
+      "unique_artifact_placeholder_50"
+    ]
+  }
+}

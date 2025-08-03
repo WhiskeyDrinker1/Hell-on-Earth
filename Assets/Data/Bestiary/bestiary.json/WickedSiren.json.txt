@@ -1,0 +1,24 @@
+{
+  "name": "Wicked Siren",
+  "category": "Aquatic",
+  "description": "A once beautiful sea maiden turned malicious, using her voice to lure prey to watery graves.",
+  "stats": {
+    "strength": { "min": 8, "max": 12 },
+    "dexterity": { "min": 12, "max": 16 },
+    "intelligence": { "min": 10, "max": 14 },
+    "constitution": { "min": 8, "max": 12 }
+  },
+  "abilities": [
+    "Sonic Wail",
+    "Charm Song",
+    "Aquatic Strike"
+  ],
+  "deathEffect": {
+    "energyBurst": { "damageMin": 2, "damageMax": 4 }
+  },
+  "loot": {
+    "type": "random",
+    "special": "Sometimes drops enchanted pearls or sea crystals"
+  },
+  "aiProfile": "cunning"
+}

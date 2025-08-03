@@ -1,0 +1,184 @@
+{
+  "MonsterSpells2": [
+    {
+      "id": "MSP-013",
+      "name": "Acidic Spew",
+      "description": "Creature releases a corrosive acid spray.",
+      "damage": "2d6 acid",
+      "moralCost": 2,
+      "alignmentImpact": {"chaotic": 1},
+      "baseLearningDifficulty": 18,
+      "masteryEffects": [
+        "Level 1: 50% chance to miss.",
+        "Level 2: Full hit chance.",
+        "Level 3: Damage increased by +1d6."
+      ],
+      "reputationImpact": {"NatureGuild": -2, "AlchemyGuild": +1}
+    },
+    {
+      "id": "MSP-014",
+      "name": "Necrotic Grasp",
+      "description": "Drains life essence on touch.",
+      "damage": "3d4 necrotic",
+      "moralCost": 5,
+      "alignmentImpact": {"evil": 3},
+      "baseLearningDifficulty": 20,
+      "masteryEffects": [
+        "Level 1: Weak life drain.",
+        "Level 2: Adds slow debuff.",
+        "Level 3: Transfers partial HP."
+      ],
+      "reputationImpact": {"HolyOrder": -3, "NecroGuild": +2}
+    },
+    {
+      "id": "MSP-015",
+      "name": "Chilling Aura",
+      "description": "Lowers the temperature around the caster, slowing enemies.",
+      "damage": "1d4 cold",
+      "moralCost": 1,
+      "alignmentImpact": {"neutral": 1},
+      "baseLearningDifficulty": 14,
+      "masteryEffects": [
+        "Level 1: Minor slow.",
+        "Level 2: Increased radius.",
+        "Level 3: Freezes weak enemies."
+      ],
+      "reputationImpact": {"FrostClan": +2, "FireOrder": -2}
+    },
+    {
+      "id": "MSP-016",
+      "name": "Cacophony Screech",
+      "description": "Piercing scream disorients foes.",
+      "damage": "1d8 sonic",
+      "moralCost": 3,
+      "alignmentImpact": {"chaotic": 2},
+      "baseLearningDifficulty": 16,
+      "masteryEffects": [
+        "Level 1: 1s stun.",
+        "Level 2: 2s stun, larger cone.",
+        "Level 3: Knockdown effect."
+      ],
+      "reputationImpact": {"BardicGuild": +1, "CivicCouncil": -2}
+    },
+    {
+      "id": "MSP-017",
+      "name": "Venom Spit",
+      "description": "Launches a blob of toxic venom.",
+      "damage": "2d4 poison",
+      "moralCost": 2,
+      "alignmentImpact": {"neutral": 1},
+      "baseLearningDifficulty": 15,
+      "masteryEffects": [
+        "Level 1: Minor poison.",
+        "Level 2: Increased range.",
+        "Level 3: Paralysis effect on crit."
+      ],
+      "reputationImpact": {"HealerGuild": -2, "AssassinGuild": +2}
+    },
+    {
+      "id": "MSP-018",
+      "name": "Shadow Step",
+      "description": "Short-range teleport through shadows.",
+      "damage": "None",
+      "moralCost": 1,
+      "alignmentImpact": {"evil": 1},
+      "baseLearningDifficulty": 12,
+      "masteryEffects": [
+        "Level 1: 10ft range.",
+        "Level 2: 20ft range.",
+        "Level 3: Leaves decoy behind."
+      ],
+      "reputationImpact": {"ThievesGuild": +2, "HolyOrder": -1}
+    },
+    {
+      "id": "MSP-019",
+      "name": "Earthen Grasp",
+      "description": "Summons stone hands to immobilize foes.",
+      "damage": "1d6 bludgeoning",
+      "moralCost": 1,
+      "alignmentImpact": {"neutral": 2},
+      "baseLearningDifficulty": 13,
+      "masteryEffects": [
+        "Level 1: Restrains one target.",
+        "Level 2: Restrains multiple.",
+        "Level 3: Petrifies weak foes."
+      ],
+      "reputationImpact": {"EarthOrder": +2, "SkyClan": -1}
+    },
+    {
+      "id": "MSP-020",
+      "name": "Lightning Burst",
+      "description": "AoE lightning strike.",
+      "damage": "3d6 lightning",
+      "moralCost": 4,
+      "alignmentImpact": {"chaotic": 2},
+      "baseLearningDifficulty": 18,
+      "masteryEffects": [
+        "Level 1: Hits one foe.",
+        "Level 2: Hits multiple foes.",
+        "Level 3: Chain lightning effect."
+      ],
+      "reputationImpact": {"StormGuild": +2, "NatureGuild": -2}
+    },
+    {
+      "id": "MSP-021",
+      "name": "Fear Gaze",
+      "description": "Instills fear into enemies.",
+      "damage": "None",
+      "moralCost": 2,
+      "alignmentImpact": {"evil": 2},
+      "baseLearningDifficulty": 14,
+      "masteryEffects": [
+        "Level 1: Fear one target.",
+        "Level 2: AoE cone.",
+        "Level 3: Panic effect (fleeing)."
+      ],
+      "reputationImpact": {"CivicCouncil": -3, "DarkCabal": +2}
+    },
+    {
+      "id": "MSP-022",
+      "name": "Molten Spike",
+      "description": "Launches a spike of molten rock.",
+      "damage": "2d6 fire",
+      "moralCost": 3,
+      "alignmentImpact": {"neutral": 1},
+      "baseLearningDifficulty": 17,
+      "masteryEffects": [
+        "Level 1: Single spike.",
+        "Level 2: Larger AoE.",
+        "Level 3: Lingering fire field."
+      ],
+      "reputationImpact": {"FireOrder": +2, "WaterOrder": -2}
+    },
+    {
+      "id": "MSP-023",
+      "name": "Leeching Curse",
+      "description": "Curse drains vitality from target.",
+      "damage": "2d4 necrotic",
+      "moralCost": 5,
+      "alignmentImpact": {"evil": 3},
+      "baseLearningDifficulty": 20,
+      "masteryEffects": [
+        "Level 1: 50% leech efficiency.",
+        "Level 2: 75% leech efficiency.",
+        "Level 3: 100% leech + slow effect."
+      ],
+      "reputationImpact": {"HolyOrder": -4, "NecroGuild": +3}
+    },
+    {
+      "id": "MSP-024",
+      "name": "Mystic Barrier",
+      "description": "Summons a magical shield.",
+      "damage": "None",
+      "moralCost": 2,
+      "alignmentImpact": {"good": 1},
+      "baseLearningDifficulty": 16,
+      "masteryEffects": [
+        "Level 1: 5% damage reduction.",
+        "Level 2: 15% reduction.",
+        "Level 3: 30% + reflect minor damage."
+      ],
+      "reputationImpact": {"HolyOrder": +3, "AssassinGuild": -2}
+    }
+  ]
+}

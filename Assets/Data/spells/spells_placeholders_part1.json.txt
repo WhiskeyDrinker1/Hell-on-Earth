@@ -1,0 +1,279 @@
+{
+  "placeholder_spells": [
+    {
+      "id": "placeholder_spell_001",
+      "name": "Placeholder Spell 001",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_002",
+      "name": "Placeholder Spell 002",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_003",
+      "name": "Placeholder Spell 003",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_004",
+      "name": "Placeholder Spell 004",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_005",
+      "name": "Placeholder Spell 005",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_006",
+      "name": "Placeholder Spell 006",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_007",
+      "name": "Placeholder Spell 007",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_008",
+      "name": "Placeholder Spell 008",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_009",
+      "name": "Placeholder Spell 009",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_010",
+      "name": "Placeholder Spell 010",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_011",
+      "name": "Placeholder Spell 011",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_012",
+      "name": "Placeholder Spell 012",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_013",
+      "name": "Placeholder Spell 013",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_014",
+      "name": "Placeholder Spell 014",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_015",
+      "name": "Placeholder Spell 015",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_016",
+      "name": "Placeholder Spell 016",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_017",
+      "name": "Placeholder Spell 017",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_018",
+      "name": "Placeholder Spell 018",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_019",
+      "name": "Placeholder Spell 019",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_020",
+      "name": "Placeholder Spell 020",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_021",
+      "name": "Placeholder Spell 021",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_022",
+      "name": "Placeholder Spell 022",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_023",
+      "name": "Placeholder Spell 023",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_024",
+      "name": "Placeholder Spell 024",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    },
+    {
+      "id": "placeholder_spell_025",
+      "name": "Placeholder Spell 025",
+      "description": "Reserved for future content.",
+      "type": "TBD",
+      "school": "TBD",
+      "manaCost": 0,
+      "difficulty": 0,
+      "effects": [],
+      "tags": ["placeholder"]
+    }
+  ]
+}
